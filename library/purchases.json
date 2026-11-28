@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:06:58.554Z",
+ "updated": "2026-11-28T16:38:15.810Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -11269,6 +11269,16 @@
    "price": 480000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795713551379,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
    "q": "gold"
   },
   {
