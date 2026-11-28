@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:01:25.608Z",
+ "updated": "2026-11-28T17:01:48.778Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12009,6 +12009,16 @@
    "price": 250000,
    "itemId": 408080014,
    "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1795813305586,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270600,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
    "q": "gold"
   },
   {
