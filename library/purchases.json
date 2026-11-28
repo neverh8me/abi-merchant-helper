@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:30:34.569Z",
+ "updated": "2026-11-28T19:36:53.958Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12002,6 +12002,16 @@
    "q": "gold"
   },
   {
+   "t": 1795804265519,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
+   "q": "purple"
+  },
+  {
    "t": 1795804940596,
    "soundId": null,
    "size": "",
@@ -12080,6 +12090,36 @@
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
    "q": "gold"
+  },
+  {
+   "t": 1795811319874,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
+   "q": "gold"
+  },
+  {
+   "t": 1795811327489,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1795811337895,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1795813019972,
