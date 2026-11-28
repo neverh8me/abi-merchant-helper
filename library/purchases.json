@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:36:53.958Z",
+ "updated": "2026-11-28T19:40:07.798Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12059,6 +12059,16 @@
    "price": 450000,
    "itemId": 408080048,
    "item": "Sergey 1 Satellite Model",
+   "q": "gold"
+  },
+  {
+   "t": 1795807361903,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
