@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:01:48.778Z",
+ "updated": "2026-11-28T17:01:53.406Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12199,6 +12199,16 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1795884727923,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
    "q": "gold"
   }
  ]
