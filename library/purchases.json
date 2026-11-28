@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:23:10.781Z",
+ "updated": "2026-11-28T21:15:50.980Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12509,6 +12509,36 @@
    "price": 70000,
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795899069572,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1795899141658,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 498060006,
+   "item": "Toland Access Card",
+   "q": "gold"
+  },
+  {
+   "t": 1795899187842,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 166000,
+   "itemId": 498060006,
+   "item": "Toland Access Card",
    "q": "gold"
   }
  ]
