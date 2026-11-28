@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:12:13.629Z",
+ "updated": "2026-11-28T19:30:34.569Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12150,6 +12150,16 @@
    "itemId": 498140003,
    "item": "Capsule TV",
    "q": "red"
+  },
+  {
+   "t": 1795828976365,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
   },
   {
    "t": 1795831845547,
