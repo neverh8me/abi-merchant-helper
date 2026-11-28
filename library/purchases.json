@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:54:10.536Z",
+ "updated": "2026-11-28T19:00:50.534Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12242,6 +12242,26 @@
    "q": "gold"
   },
   {
+   "t": 1795869435311,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050039,
+   "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
+   "t": 1795870667026,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050039,
+   "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
    "t": 1795870902901,
    "soundId": null,
    "size": "",
@@ -12279,6 +12299,26 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795873400259,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1795873403353,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080054,
+   "item": "Gold Pen",
    "q": "gold"
   },
   {
