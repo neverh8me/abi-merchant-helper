@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:05:40.435Z",
+ "updated": "2026-11-28T16:06:58.554Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -11510,6 +11510,26 @@
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
    "q": "gold"
+  },
+  {
+   "t": 1795731760694,
+   "soundId": "lib:electronicdevice",
+   "size": "2x2",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1795731822353,
+   "soundId": "lib:med_statue",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1795741173171,
