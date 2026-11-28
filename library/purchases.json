@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:01:20.796Z",
+ "updated": "2026-11-28T12:36:33.608Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -11712,6 +11712,16 @@
    "q": "red"
   },
   {
+   "t": 1795797328835,
+   "soundId": "lib:med_statue",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
    "t": 1795797565263,
    "soundId": null,
    "size": "",
@@ -11732,6 +11742,26 @@
    "q": "purple"
   },
   {
+   "t": 1795799047859,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795799063959,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
    "t": 1795800177293,
    "soundId": null,
    "size": "",
@@ -11749,6 +11779,16 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1795800330416,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
    "q": "gold"
   },
   {
