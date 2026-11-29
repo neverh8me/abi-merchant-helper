@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:13:40.385Z",
+ "updated": "2026-11-29T06:52:33.145Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12752,6 +12752,16 @@
    "q": "gold"
   },
   {
+   "t": 1795899464880,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
    "t": 1795900758173,
    "soundId": null,
    "size": "",
@@ -12760,6 +12770,26 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1795904311732,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1795904330341,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
   }
  ]
 }
