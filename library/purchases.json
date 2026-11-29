@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:01:44.510Z",
+ "updated": "2026-11-29T19:03:22.964Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13399,6 +13399,16 @@
    "price": 250000,
    "itemId": 408140022,
    "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1795978969181,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
    "q": "gold"
   }
  ]
