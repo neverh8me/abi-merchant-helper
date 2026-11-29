@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:47:57.491Z",
+ "updated": "2026-11-29T09:59:03.228Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12670,6 +12670,36 @@
    "itemId": 408100002,
    "item": "Air Tightness Tester",
    "q": "purple"
+  },
+  {
+   "t": 1795886142260,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
+  },
+  {
+   "t": 1795886142261,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498080009,
+   "item": "Lyre",
+   "q": "red"
+  },
+  {
+   "t": 1795886154631,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
   },
   {
    "t": 1795886923750,
