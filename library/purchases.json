@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:25:57.429Z",
+ "updated": "2026-11-29T18:47:12.304Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13310,6 +13310,16 @@
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
    "q": "red"
+  },
+  {
+   "t": 1795954845375,
+   "soundId": "lib:med_statue",
+   "size": "2x3",
+   "label": "",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1795958418850,
