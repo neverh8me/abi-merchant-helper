@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:57:10.590Z",
+ "updated": "2026-11-29T20:58:24.693Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12349,6 +12349,16 @@
    "price": 200000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1795818837828,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
    "q": "gold"
   },
   {
