@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:56:42.103Z",
+ "updated": "2026-11-29T14:59:59.117Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13085,6 +13085,16 @@
    "t": 1795908342687,
    "soundId": null,
    "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1795911171829,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x3",
    "label": "Uncommon Mystery Cargo",
    "price": 216000,
    "itemId": 498100003,
