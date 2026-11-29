@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:59:59.117Z",
+ "updated": "2026-11-29T15:49:10.984Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13210,6 +13210,16 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1795964263302,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498060004,
+   "item": "Voice of Civilization Gold Record",
+   "q": "red"
   }
  ]
 }
