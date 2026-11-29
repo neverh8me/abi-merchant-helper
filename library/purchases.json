@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:10:58.889Z",
+ "updated": "2026-11-29T16:18:19.476Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12692,6 +12692,36 @@
    "q": "gold"
   },
   {
+   "t": 1795874013772,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1795874091703,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1795874091704,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1795875312163,
    "soundId": null,
    "size": "",
@@ -12722,6 +12752,26 @@
    "q": "red"
   },
   {
+   "t": 1795876820925,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1795876846726,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
    "t": 1795877331535,
    "soundId": null,
    "size": "",
@@ -12730,6 +12780,66 @@
    "itemId": 408030028,
    "item": "Vector Processor",
    "q": "gold"
+  },
+  {
+   "t": 1795880062069,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795880072347,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070003,
+   "item": "Blood Glucose Meter Set",
+   "q": "gold"
+  },
+  {
+   "t": 1795880083932,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795880087821,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1795880095903,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1795880165977,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
   },
   {
    "t": 1795880277976,
