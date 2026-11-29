@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:39:37.927Z",
+ "updated": "2026-11-29T05:13:40.385Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12492,6 +12492,36 @@
    "q": "gold"
   },
   {
+   "t": 1795870514470,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1795870523645,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1795870552490,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050026,
+   "item": "Hydraulic Wrench",
+   "q": "gold"
+  },
+  {
    "t": 1795870667026,
    "soundId": null,
    "size": "",
@@ -12570,6 +12600,26 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1795875781720,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1795875781724,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1795880277976,
