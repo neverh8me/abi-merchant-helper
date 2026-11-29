@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:53:50.363Z",
+ "updated": "2026-11-29T20:57:10.590Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13309,6 +13309,36 @@
    "price": 168000,
    "itemId": 408080004,
    "item": "Gold Watch",
+   "q": "gold"
+  },
+  {
+   "t": 1795925806892,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1795925851587,
+   "soundId": "lib:med_statue",
+   "size": "1x2",
+   "label": "",
+   "price": 200000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
+   "t": 1795943891604,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
    "q": "gold"
   },
   {
