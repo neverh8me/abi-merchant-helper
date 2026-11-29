@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:05:52.916Z",
+ "updated": "2026-11-29T19:53:50.363Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -3360,6 +3360,16 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1794858757424,
+   "soundId": "lib:med_statue",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1794859041687,
