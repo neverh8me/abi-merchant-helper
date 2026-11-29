@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:59:03.228Z",
+ "updated": "2026-11-29T11:10:05.589Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12859,6 +12859,16 @@
    "price": 70000,
    "itemId": 408040004,
    "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1795950489561,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   }
  ]
