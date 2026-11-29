@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:17:59.647Z",
+ "updated": "2026-11-29T13:18:14.519Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12990,6 +12990,86 @@
    "itemId": 408040004,
    "item": "Car Battery",
    "q": "gold"
+  },
+  {
+   "t": 1795908308463,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795908308478,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1795908338715,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 408060042,
+   "item": "Camping Tarp",
+   "q": "blue"
+  },
+  {
+   "t": 1795908342687,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1795911251251,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 408060042,
+   "item": "Camping Tarp",
+   "q": "blue"
+  },
+  {
+   "t": 1795911251253,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1795911251253,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1795911251253,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408050019,
+   "item": "Blower",
+   "q": "purple"
   },
   {
    "t": 1795915457055,
