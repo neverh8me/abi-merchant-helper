@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:57:31.292Z",
+ "updated": "2026-11-29T14:10:01.708Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13159,6 +13159,26 @@
    "price": 270000,
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1795958418850,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1795958428140,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
    "q": "red"
   }
  ]
