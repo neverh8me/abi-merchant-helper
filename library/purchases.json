@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:52:33.145Z",
+ "updated": "2026-11-29T09:47:57.491Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -12662,6 +12662,16 @@
    "q": "gold"
   },
   {
+   "t": 1795885369875,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
+   "q": "purple"
+  },
+  {
    "t": 1795886923750,
    "soundId": null,
    "size": "",
@@ -12689,6 +12699,36 @@
    "price": 216000,
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1795888811828,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1795888828394,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1795888869391,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
    "q": "gold"
   },
   {
