@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:40:28.579Z",
+ "updated": "2026-11-30T16:52:16.502Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -11320,6 +11320,16 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1795705290751,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
   },
   {
    "t": 1795705356066,
