@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:03:47.540Z",
+ "updated": "2026-11-30T21:20:43.365Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14569,6 +14569,36 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796071241720,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796071249664,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1796071257743,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498120003,
+   "item": "T-147 Individual Communication Device",
    "q": "gold"
   },
   {
