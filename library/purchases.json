@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:03:26.211Z",
+ "updated": "2026-11-30T17:46:47.291Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14059,6 +14059,26 @@
    "price": 250000,
    "itemId": 408140022,
    "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1795967417867,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1795967513025,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70080,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
