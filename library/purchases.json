@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:43:52.463Z",
+ "updated": "2026-11-30T10:38:46.237Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13640,6 +13640,36 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1795939015364,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1795939074107,
+   "soundId": "lib:med_statue",
+   "size": "2x3",
+   "label": "",
+   "price": 440000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1795939089140,
+   "soundId": null,
+   "size": "",
+   "label": "Collectibles",
+   "price": 160000,
+   "itemId": 408080022,
+   "item": "Spur",
+   "q": "blue"
   },
   {
    "t": 1795942909761,
