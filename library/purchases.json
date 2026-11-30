@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:20:10.633Z",
+ "updated": "2026-11-30T14:50:23.605Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14020,6 +14020,36 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1795972193433,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
+  },
+  {
+   "t": 1795972202563,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1795972251682,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498140005,
+   "item": "MRID Clamshell Laptop",
+   "q": "red"
   },
   {
    "t": 1795978969181,
