@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:32:01.210Z",
+ "updated": "2026-11-30T16:36:02.847Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13159,6 +13159,16 @@
    "price": 216000,
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1795887604221,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140001,
+   "item": "Game Console",
    "q": "gold"
   },
   {
