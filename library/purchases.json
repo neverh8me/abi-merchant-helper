@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:57:03.903Z",
+ "updated": "2026-11-30T14:59:05.713Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14162,6 +14162,16 @@
    "q": "gold"
   },
   {
+   "t": 1796035167056,
+   "soundId": "lib:med_metal_blunt",
+   "size": "2x3",
+   "label": "",
+   "price": 550000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
    "t": 1796035235405,
    "soundId": null,
    "size": "",
@@ -14179,6 +14189,26 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796037092094,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796037147690,
+   "soundId": null,
+   "size": "",
+   "label": "Collectibles",
+   "price": 160000,
+   "itemId": 408080024,
+   "item": "Gold Block",
    "q": "gold"
   },
   {
@@ -14209,6 +14239,36 @@
    "price": 56000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796040363957,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796040419069,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1796040490462,
+   "soundId": null,
+   "size": "",
+   "label": "Collectibles",
+   "price": 160000,
+   "itemId": 408080048,
+   "item": "Sergey 1 Satellite Model",
    "q": "gold"
   },
   {
