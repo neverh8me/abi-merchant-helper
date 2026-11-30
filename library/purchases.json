@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:16:52.381Z",
+ "updated": "2026-11-30T03:25:50.458Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13765,6 +13765,26 @@
    "t": 1795978969181,
    "soundId": null,
    "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1795988977955,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050039,
+   "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
+   "t": 1795989181446,
+   "soundId": "lib:electronicdevice",
+   "size": "2x2",
    "label": "Mystery Cargo",
    "price": 70000,
    "itemId": 408100011,
