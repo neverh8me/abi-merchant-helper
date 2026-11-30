@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:05:13.123Z",
+ "updated": "2026-11-30T09:26:18.208Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13620,6 +13620,16 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1795942909761,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408060044,
+   "item": "Handheld Fill Light",
+   "q": "purple"
   },
   {
    "t": 1795943891604,
