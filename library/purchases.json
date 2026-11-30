@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:26:18.208Z",
+ "updated": "2026-11-30T09:31:37.140Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -2080,6 +2080,26 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1794770278157,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1794770281574,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1794770334020,
