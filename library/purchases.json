@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:38:46.237Z",
+ "updated": "2026-11-30T10:39:34.965Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13772,6 +13772,16 @@
    "q": "red"
   },
   {
+   "t": 1795960077761,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
    "t": 1795960086323,
    "soundId": null,
    "size": "",
@@ -13812,6 +13822,26 @@
    "q": "purple"
   },
   {
+   "t": 1795964240558,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
+  },
+  {
+   "t": 1795964243309,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498060004,
+   "item": "Voice of Civilization Gold Record",
+   "q": "red"
+  },
+  {
    "t": 1795964263302,
    "soundId": null,
    "size": "",
@@ -13820,6 +13850,36 @@
    "itemId": 498060004,
    "item": "Voice of Civilization Gold Record",
    "q": "red"
+  },
+  {
+   "t": 1795965597036,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
+  },
+  {
+   "t": 1795965674635,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795965674637,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408140022,
+   "item": "Video Camera",
+   "q": "gold"
   },
   {
    "t": 1795966204374,
