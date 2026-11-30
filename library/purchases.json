@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:45:45.463Z",
+ "updated": "2026-11-30T14:20:10.633Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14122,6 +14122,26 @@
    "q": "gold"
   },
   {
+   "t": 1796038458058,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796038620546,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
+   "q": "purple"
+  },
+  {
    "t": 1796040055620,
    "soundId": null,
    "size": "",
@@ -14130,6 +14150,76 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1796040491969,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796046347335,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030004,
+   "item": "Graphics Card",
+   "q": "gold"
+  },
+  {
+   "t": 1796046404276,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140022,
+   "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1796048014841,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140022,
+   "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1796048014841,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030004,
+   "item": "Graphics Card",
+   "q": "gold"
+  },
+  {
+   "t": 1796048055730,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796048318292,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
