@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:52:37.775Z",
+ "updated": "2026-11-30T14:57:03.903Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -6540,6 +6540,16 @@
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
    "q": "gold"
+  },
+  {
+   "t": 1795231179677,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
   },
   {
    "t": 1795231188812,
