@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:26:14.900Z",
+ "updated": "2026-11-30T18:43:27.783Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14350,6 +14350,16 @@
    "itemId": 408100002,
    "item": "Air Tightness Tester",
    "q": "purple"
+  },
+  {
+   "t": 1796039823759,
+   "soundId": "lib:med_statue",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
   },
   {
    "t": 1796040055620,
