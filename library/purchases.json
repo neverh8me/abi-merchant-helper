@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:26:49.502Z",
+ "updated": "2026-12-01T21:31:49.724Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15429,6 +15429,16 @@
    "price": 70000,
    "itemId": 408050039,
    "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
+   "t": 1796097228818,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 50000,
+   "itemId": 498070012,
+   "item": "Blocker Injector",
    "q": "gold"
   },
   {
