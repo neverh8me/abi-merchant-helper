@@ -1,30 +1,32 @@
-/* The daisyUI theme of ABI: Merchant Helper (dark, after YT Music). Used by the page and by the start screen. */
+/* The daisyUI theme of ABI: Merchant Helper: calm graphite, one accent, one radius. Used by the page and by the start screen. */
 [data-theme="abi"] {
   color-scheme: dark;
-  --color-base-100: #050507;
-  --color-base-200: #111116;
-  --color-base-300: #1d1d24;
-  --color-base-content: #f5f5f7;
-  --abi-muted: #9a9aa6; /* secondary text; not a daisyUI token, used by the page and its canvases */
-  --color-primary: #f0b429;
-  --color-primary-content: #111111;
-  --color-secondary: #3b82f6;
-  --color-secondary-content: #ffffff;
-  --color-accent: #ff2e4d;
-  --color-accent-content: #ffffff;
-  --color-neutral: #2c2c36;
-  --color-neutral-content: #f5f5f7;
-  --color-info: #93c5fd;
-  --color-info-content: #111111;
-  --color-success: #3ecf8e;
-  --color-success-content: #111111;
-  --color-warning: #f0b429;
-  --color-warning-content: #111111;
-  --color-error: #ef4444;
-  --color-error-content: #ffffff;
-  --radius-selector: 1rem;
-  --radius-field: 0.5rem;
-  --radius-box: 1rem;
+  --color-base-100: #1b1f27; /* page */
+  --color-base-200: #232833; /* cards */
+  --color-base-300: #343b49; /* lines */
+  --color-base-content: #e9ecf2;
+  --abi-muted: #9aa3b2; /* secondary text; not a daisyUI token, used by the page and its canvases */
+  --abi-raised: #2b313e; /* controls and inner blocks on a card */
+  --abi-faint: #6e7787;  /* section labels */
+  --color-primary: #e8a33d;
+  --color-primary-content: #1b1f27;
+  --color-secondary: #6aa8f0;
+  --color-secondary-content: #1b1f27;
+  --color-accent: #f26d6d;
+  --color-accent-content: #1b1f27;
+  --color-neutral: #2b313e;
+  --color-neutral-content: #e9ecf2;
+  --color-info: #6aa8f0;
+  --color-info-content: #1b1f27;
+  --color-success: #5cc98f;
+  --color-success-content: #1b1f27;
+  --color-warning: #e8a33d;
+  --color-warning-content: #1b1f27;
+  --color-error: #f26d6d;
+  --color-error-content: #1b1f27;
+  --radius-selector: 0.625rem;
+  --radius-field: 0.625rem;
+  --radius-box: 0.875rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;

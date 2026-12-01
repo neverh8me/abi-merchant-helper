@@ -16,6 +16,7 @@ The app listens to the game's sound when you drag a cargo, and it watches the me
 ## Features
 
 - **Two views.** **Catch** shows only what you need at the merchant: the result, the map, the best buys and the session. **Setup** holds the rest: screen and language, merchant options, sound level, the log, your sounds and the help.
+- **Calm look.** A soft graphite theme instead of black, one accent colour, buttons of one height and shape. The answer comes first and big: the verdict, a red-chance bar, the items and the payback; under the map the best buys and the session as plain tiles.
 - **Sound recognition.** When you drag a cargo, the game plays a pickup sound that depends on the item inside. ABI: Merchant Helper matches that sound against a library of reference game sounds and narrows down the possible items.
 - **Red chance.** The probability combines four inputs: the sound, the cargo size, the cargo label (Common / Uncommon / Rare Mystery Cargo or a category like *Tools*) and the price. Every merchant pool carries the label of its cargo, so the odds come from exactly the pools of that label and price. Reds mostly drop from Mystery Cargo, but also from some rarer category cargo (Rare Collectibles, Rare Medical Supplies, Uncommon Military Items…).
 - **Automatic merchant map.**

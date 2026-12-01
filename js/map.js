@@ -54,12 +54,12 @@ function drawMapInner() {
 
     if (rec.bought) {
       // already bought: dimmed, with what dropped
-      c.fillStyle = 'rgba(11,12,15,.7)';
+      c.fillStyle = 'rgba(27,31,39,.72)';
       c.fillRect(x + 2, y + 2, w - 4, h - 4);
       if (rec.bought.img) { c.globalAlpha = 0.6; drawItemIcon(c, rec.bought, x + 8, y + 8, w - 16, h - 16); c.globalAlpha = 1; }
       c.strokeStyle = THEME.neutral; c.lineWidth = 1;
       c.strokeRect(x + 2.5, y + 2.5, w - 5, h - 5);
-      c.fillStyle = '#22c55e'; c.font = 'bold 14px system-ui, sans-serif'; c.textAlign = 'left'; c.textBaseline = 'top';
+      c.fillStyle = '#5cc98f'; c.font = 'bold 14px system-ui, sans-serif'; c.textAlign = 'left'; c.textBaseline = 'top';
       c.fillText('✓', x + 6, y + 4);
       continue;
     }
@@ -71,7 +71,7 @@ function drawMapInner() {
     if (!sound) {
       if (label && label.category && !revealed && !labelCanRed(label)) {
         // a category cargo whose pools hold no reds (Tools, Paper…): dimmed
-        c.fillStyle = 'rgba(11,12,15,.6)';
+        c.fillStyle = 'rgba(27,31,39,.6)';
         c.fillRect(x + 2, y + 2, w - 4, h - 4);
         c.strokeStyle = THEME.line; c.lineWidth = 1;
         c.strokeRect(x + 2.5, y + 2.5, w - 5, h - 5);
@@ -125,8 +125,9 @@ function drawMapInner() {
     // If there is one item (or nearly certain), one big picture.
     const cands = itemOdds(sound, size, info).filter(x => x.p >= 0.02);
     const top = cands.slice().sort((a, b) => b.p - a.p)[0];
-    c.fillStyle = red > 0 ? 'rgba(127,29,29,.55)' : THEME.panel;
+    c.fillStyle = THEME.panel;
     c.fillRect(x + 2, y + 2, w - 4, h - 4);
+    if (red > 0) { c.fillStyle = 'rgba(242,109,109,.14)'; c.fillRect(x + 2, y + 2, w - 4, h - 4); } // a light red tint, the border says the rest
     if (top && (cands.length === 1 || top.p >= 0.995)) {
       drawItemIcon(c, top.it, x + 6, y + 4, w - 12, h - 16);
       c.fillStyle = qById[top.it.q].color;
@@ -167,7 +168,7 @@ function drawMapInner() {
     const r0 = (viewport.y + offset) / P - minR, r1 = (viewport.y + viewport.h + offset) / P - minR;
     const c0 = (viewport.x - phaseX) / P - minC, c1 = (viewport.x + viewport.w - phaseX) / P - minC;
     c.save();
-    c.setLineDash([6, 4]); c.strokeStyle = 'rgba(230,232,235,.55)'; c.lineWidth = 1.5;
+    c.setLineDash([6, 4]); c.strokeStyle = 'rgba(233,236,242,.45)'; c.lineWidth = 1.5;
     c.strokeRect(c0 * MAP_U + 1, r0 * MAP_U + 1, (c1 - c0) * MAP_U - 2, (r1 - r0) * MAP_U - 2);
     c.restore();
   }

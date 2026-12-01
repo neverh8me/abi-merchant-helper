@@ -165,7 +165,7 @@ function payback(list, price) {
   return { ev, price, more, min: min === Infinity ? 0 : min, max, verdict };
 }
 
-const VERDICT_COLOR = { good: '#22c55e', gamble: '#f0b429', bad: '#ef4444' };
+const VERDICT_COLOR = { good: '#5cc98f', gamble: '#e8a33d', bad: '#f26d6d' }; // the theme's success / warning / error
 function paybackRow(pb) {
   if (!pb) return '';
   const c = VERDICT_COLOR[pb.verdict];
@@ -213,9 +213,9 @@ function renderSession() {
   const diff = spentK ? Math.round((value / spentK - 1) * 100) : 0;
   const c = diff >= 0 ? VERDICT_COLOR.good : VERDICT_COLOR.bad;
   const last = mine[mine.length - 1];
-  $('session').innerHTML = head + `<div>${esc(tr('session.line', { n: mine.length, spent: money(spentK), red: reds, value: money(value) }))}
-    <b style="color:${c}">(${diff > 0 ? '+' : ''}${diff}%)</b></div>
-    <div class="muted">${esc(tr('session.last', { item: last.item || '?' }))}</div>`;
+  const stat = (k, v, color) => `<div class="stat"><small>${esc(tr(k))}</small><b${color ? ` style="color:${color}"` : ''}>${v}</b></div>`;
+  $('session').innerHTML = head + `<div class="stats">${stat('session.bought', mine.length)}${stat('session.spent', money(spentK))}${stat('session.reds', reds, reds ? redColor(1) : '')}</div>
+    <div class="last">${esc(tr('session.worth', { value: money(value) }))} <b style="color:${c}">(${diff > 0 ? '+' : ''}${diff}%)</b> · ${esc(tr('session.last', { item: last.item || '?' }))}</div>`;
 }
 $('session').addEventListener('click', e => {
   if (e.target.id !== 'btnSessionReset') return;
@@ -249,15 +249,16 @@ function renderBestBuys(list) {
   const el = $('bestBuys');
   if (!list.length) { el.innerHTML = ''; return; }
   el.innerHTML = `<h3>${esc(tr('best.title', { n: buysPerRaid }))}</h3>` + list.map((b, i) => `
-    <div class="best"><span class="rank">#${i + 1}</span>
-      <span>${esc(cargoHead(b.rec))} → ~${money(b.pb.ev)} <b style="color:${VERDICT_COLOR[b.pb.verdict]}">(+${money(b.profit)})</b></span>
+    <div class="best"><span class="rank">${i + 1}</span>
+      <span class="grow">${esc(cargoHead(b.rec))} → ~${money(b.pb.ev)}</span><b style="color:${VERDICT_COLOR[b.pb.verdict]}">+${money(b.profit)}</b>
     </div>`).join('');
 }
 
 // The "Red chance NN%" row
 function chanceRow(red) {
   const c = redColor(red);
-  return `<div class="chance" style="border-color:${c}66;background:${c}14"><span><span class="dot" style="background:${c}"></span> ${tr('pop.red')}</span><b style="color:${c}">${pct(red)}</b></div>`;
+  return `<div class="meter"><div class="meter-row"><span>${tr('pop.red')}</span><b style="color:${c}">${pct(red)}</b></div>
+    <div class="bar"><i style="width:${Math.max(2, Math.round(red * 100))}%;background:${c}"></i></div></div>`;
 }
 
 // Tiles of possible items: picture, quality bar, chance. Reds first, zero ones are not shown.
