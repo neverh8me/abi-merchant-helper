@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:48:01.276Z",
+ "updated": "2026-12-01T03:43:01.878Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14622,6 +14622,26 @@
    "q": "gold"
   },
   {
+   "t": 1796059725003,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796062650250,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
    "t": 1796065610879,
    "soundId": "lib:small_metal_crisp",
    "size": "2x3",
@@ -14630,6 +14650,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796066700795,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   },
   {
    "t": 1796071241720,
