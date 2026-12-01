@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:36:21.545Z",
+ "updated": "2026-12-01T23:13:35.577Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15729,6 +15729,26 @@
    "price": 250000,
    "itemId": 408080041,
    "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1796160154163,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796163467264,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
   }
  ]
