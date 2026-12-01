@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:45:12.864Z",
+ "updated": "2026-12-01T19:48:07.507Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15452,6 +15452,16 @@
    "q": "gold"
   },
   {
+   "t": 1796125824642,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
    "t": 1796135134137,
    "soundId": null,
    "size": "",
@@ -15500,6 +15510,36 @@
    "itemId": 498100003,
    "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
+  },
+  {
+   "t": 1796137406166,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140001,
+   "item": "Game Console",
+   "q": "gold"
+  },
+  {
+   "t": 1796137420306,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1796137433878,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
   },
   {
    "t": 1796138659689,
