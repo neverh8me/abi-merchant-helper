@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:56:17.810Z",
+ "updated": "2026-12-01T11:01:21.280Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15000,6 +15000,16 @@
    "itemId": 408120014,
    "item": "Radio",
    "q": "purple"
+  },
+  {
+   "t": 1796112356466,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
   }
  ]
 }
