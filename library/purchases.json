@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:16:46.985Z",
+ "updated": "2026-12-01T01:13:37.828Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14670,6 +14670,26 @@
    "itemId": 498060003,
    "item": "Quantum 2000 Toy Robot",
    "q": "red"
+  },
+  {
+   "t": 1796081424206,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1796081424206,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
   }
  ]
 }
