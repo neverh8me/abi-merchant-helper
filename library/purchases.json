@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:20:28.171Z",
+ "updated": "2026-12-01T08:03:19.320Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13919,6 +13919,26 @@
    "price": 270000,
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1795952067803,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
+  },
+  {
+   "t": 1795952077596,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408080039,
+   "item": "Majestic Sculpture",
    "q": "red"
   },
   {
