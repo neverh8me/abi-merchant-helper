@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:03:19.320Z",
+ "updated": "2026-12-01T08:22:33.162Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13089,6 +13089,16 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1795882380991,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
