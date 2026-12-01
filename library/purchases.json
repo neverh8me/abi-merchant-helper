@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:34:17.457Z",
+ "updated": "2026-12-01T14:45:46.811Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14992,6 +14992,16 @@
    "q": "gold"
   },
   {
+   "t": 1796074194633,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498060005,
+   "item": "Northern Stars Amber Drink",
+   "q": "red"
+  },
+  {
    "t": 1796074250534,
    "soundId": null,
    "size": "",
@@ -15000,6 +15010,26 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796075750416,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498060005,
+   "item": "Northern Stars Amber Drink",
+   "q": "red"
+  },
+  {
+   "t": 1796075803548,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   },
   {
    "t": 1796075864925,
