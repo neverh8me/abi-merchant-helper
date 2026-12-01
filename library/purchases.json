@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:32:02.226Z",
+ "updated": "2026-12-01T14:34:17.457Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14979,6 +14979,36 @@
    "price": 250000,
    "itemId": 408140022,
    "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1796074086527,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796074250534,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796075864925,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
