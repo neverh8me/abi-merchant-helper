@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:56:51.109Z",
+ "updated": "2026-12-01T18:58:09.505Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15202,6 +15202,16 @@
    "q": "red"
   },
   {
+   "t": 1796074215113,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1796074250534,
    "soundId": null,
    "size": "",
@@ -15239,6 +15249,16 @@
    "price": 470000,
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796075999530,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
    "q": "gold"
   },
   {
