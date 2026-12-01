@@ -183,9 +183,15 @@ const Vision = (() => {
     const vs = peaks.map(q => q.v).sort((a, b) => a - b), med = vs[vs.length >> 1];
     return peaks.map(q => {
       if (!(q.v >= med * 0.35) || !q.v) return q.e;
+      // weighted centre over ±4 px with a Gaussian falloff (sigma ≈ 2): steadier lines at low resolution
       let s = 0, sw = 0;
-      for (let x = q.best - 2; x <= q.best + 2; x++) if (p[x] >= q.v * 0.6) { s += x * p[x]; sw += p[x]; }
-      return Math.round(s / sw);
+      for (let dx = -4; dx <= 4; dx++) {
+        const x = q.best + dx, pv = p[x] || 0;
+        if (!pv) continue;
+        const wt = Math.exp(-dx * dx / 8) * pv;
+        s += x * wt; sw += wt;
+      }
+      return sw > 0 ? Math.round(s / sw) : q.e;
     });
   }
 

@@ -158,6 +158,11 @@ async function openOverlay() {
     catch { report('error', tr('log.noPip')); return; }
   }
   overlayWin = w;
+  // the theme colours live under [data-theme="abi"]: without it the overlay text is black on black
+  for (const a of ['data-theme', 'lang', 'dir']) {
+    const v = document.documentElement.getAttribute(a);
+    if (v) w.document.documentElement.setAttribute(a, v);
+  }
   for (const ss of document.styleSheets) {
     try {
       const st = w.document.createElement('style');

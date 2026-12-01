@@ -123,6 +123,10 @@
   #toasts .alert { max-width: 420px; }
   .ic { width: 16px; height: 16px; flex: none; }
   .win-btn.close:hover { background: var(--color-error); color: var(--color-error-content); }
+  /* disabled controls stay readable: daisyUI dims them to ~20% (about 1.9:1 on the dark panels) */
+  .btn:disabled, .btn[disabled] { color: color-mix(in oklab, var(--color-base-content) 68%, transparent); }
+  .btn-primary:disabled, .btn-primary[disabled] { color: color-mix(in oklab, var(--color-primary-content) 68%, transparent); }
+  .btn-error:disabled, .btn-error[disabled] { color: color-mix(in oklab, var(--color-error-content) 68%, transparent); }
 </style>
 <script>
 // In the app the page's storage starts empty (another browser profile). Once, before anything reads it, it is

@@ -95,7 +95,10 @@ function drawMapInner() {
         c.strokeStyle = revealed.color; c.lineWidth = 3;
         c.strokeRect(x + 3, y + 3, w - 6, h - 6);
         c.font = 'bold 11px system-ui, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'bottom';
-        c.fillStyle = revealed.color;
+        // white letters with a dark outline stay readable over a tint of the quality's own colour
+        c.lineWidth = 3; c.strokeStyle = THEME.bg;
+        c.strokeText(qName(revealed), x + w / 2, y + h - 4);
+        c.fillStyle = THEME.text;
         c.fillText(qName(revealed), x + w / 2, y + h - 4);
       } else {
         c.strokeStyle = THEME.neutral; c.lineWidth = 1;
