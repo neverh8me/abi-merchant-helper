@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:22:33.162Z",
+ "updated": "2026-12-01T08:24:42.971Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14662,6 +14662,46 @@
    "q": "gold"
   },
   {
+   "t": 1796052530767,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
+   "t": 1796052577157,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408050030,
+   "item": "Pipe Cleaning Kit",
+   "q": "purple"
+  },
+  {
+   "t": 1796052581429,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408050006,
+   "item": "Toolkit",
+   "q": "purple"
+  },
+  {
+   "t": 1796052605426,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
    "t": 1796052649239,
    "soundId": null,
    "size": "",
@@ -14712,6 +14752,36 @@
    "q": "gold"
   },
   {
+   "t": 1796060209823,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408050006,
+   "item": "Toolkit",
+   "q": "purple"
+  },
+  {
+   "t": 1796060259433,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408050030,
+   "item": "Pipe Cleaning Kit",
+   "q": "purple"
+  },
+  {
+   "t": 1796062442093,
+   "soundId": null,
+   "size": "",
+   "label": "Collectibles",
+   "price": 168000,
+   "itemId": 408080024,
+   "item": "Gold Block",
+   "q": "gold"
+  },
+  {
    "t": 1796062650250,
    "soundId": null,
    "size": "",
@@ -14739,6 +14809,26 @@
    "price": 250000,
    "itemId": 498100006,
    "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1796067750010,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1796070165907,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
    "q": "purple"
   },
   {
