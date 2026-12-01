@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:32:15.592Z",
+ "updated": "2026-12-01T22:36:21.545Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14469,6 +14469,36 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795992344774,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498080008,
+   "item": "Hefra Egg",
+   "q": "red"
+  },
+  {
+   "t": 1795994618744,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1795994691083,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080054,
+   "item": "Gold Pen",
    "q": "gold"
   },
   {
