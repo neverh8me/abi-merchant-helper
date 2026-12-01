@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:03:20.666Z",
+ "updated": "2026-12-01T16:06:59.354Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15189,6 +15189,26 @@
    "price": 70000,
    "itemId": 498090001,
    "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1796086254193,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1796088135418,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
