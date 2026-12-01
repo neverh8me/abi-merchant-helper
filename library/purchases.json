@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:08:18.713Z",
+ "updated": "2026-12-01T16:33:45.792Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14930,6 +14930,26 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1796059791555,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
+  },
+  {
+   "t": 1796059812731,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1796060209823,
