@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:58:09.505Z",
+ "updated": "2026-12-01T18:58:27.283Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15439,6 +15439,16 @@
    "price": 168000,
    "itemId": 408080028,
    "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796124498367,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
    "q": "gold"
   },
   {
