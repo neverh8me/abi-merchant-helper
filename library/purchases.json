@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:00:42.132Z",
+ "updated": "2026-12-02T05:01:49.161Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15679,6 +15679,16 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796146570875,
+   "soundId": "lib:med_statue",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
    "q": "gold"
   },
   {
