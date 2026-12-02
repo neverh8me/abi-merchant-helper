@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:13:47.222Z",
+ "updated": "2026-12-02T16:30:22.972Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16350,6 +16350,16 @@
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
    "q": "gold"
+  },
+  {
+   "t": 1796212362041,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796222577559,
