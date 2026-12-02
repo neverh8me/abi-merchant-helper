@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:18:49.430Z",
+ "updated": "2026-12-02T20:19:40.273Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15279,6 +15279,46 @@
    "price": 200000,
    "itemId": 408140024,
    "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1796069723394,
+   "soundId": "lib:electronicdevice",
+   "size": "2x2",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796069812344,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796069821283,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796069901905,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
