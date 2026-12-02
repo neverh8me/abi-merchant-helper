@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:45:34.136Z",
+ "updated": "2026-12-02T04:25:28.602Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15810,6 +15810,26 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1796184656307,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1796184658783,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498040002,
+   "item": "Ni-Cd Battery Pack",
+   "q": "gold"
   }
  ]
 }
