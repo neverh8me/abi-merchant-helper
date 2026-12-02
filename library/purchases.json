@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:11:14.672Z",
+ "updated": "2026-12-02T20:11:19.028Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16160,6 +16160,16 @@
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
    "q": "red"
+  },
+  {
+   "t": 1796152839846,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
   },
   {
    "t": 1796156248613,
