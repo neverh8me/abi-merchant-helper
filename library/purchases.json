@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:12:34.919Z",
+ "updated": "2026-12-02T10:45:52.560Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15762,6 +15762,26 @@
    "q": "gold"
   },
   {
+   "t": 1796152541964,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 650000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1796152543010,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550090,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
    "t": 1796157316825,
    "soundId": null,
    "size": "",
@@ -15810,6 +15830,26 @@
    "itemId": 498120003,
    "item": "T-147 Individual Communication Device",
    "q": "gold"
+  },
+  {
+   "t": 1796159977484,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 510600,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796159977485,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 560000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796160154163,
