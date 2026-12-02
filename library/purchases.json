@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:11:18.944Z",
+ "updated": "2026-12-02T16:13:47.222Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16200,6 +16200,16 @@
    "itemId": 498040001,
    "item": "Solar Charger",
    "q": "gold"
+  },
+  {
+   "t": 1796170980405,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796181206792,
