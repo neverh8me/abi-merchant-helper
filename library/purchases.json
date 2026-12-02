@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:50:38.829Z",
+ "updated": "2026-12-02T14:54:11.831Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15882,6 +15882,36 @@
    "q": "purple"
   },
   {
+   "t": 1796145205301,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408060030,
+   "item": "Game Cartridge",
+   "q": "purple"
+  },
+  {
+   "t": 1796145205302,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408140001,
+   "item": "Game Console",
+   "q": "gold"
+  },
+  {
+   "t": 1796145205302,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100001,
+   "item": "Gas Analyzer",
+   "q": "purple"
+  },
+  {
    "t": 1796146317471,
    "soundId": null,
    "size": "",
@@ -15970,6 +16000,26 @@
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
    "q": "red"
+  },
+  {
+   "t": 1796156248613,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1796156301306,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
   },
   {
    "t": 1796157316825,
