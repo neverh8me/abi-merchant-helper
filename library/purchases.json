@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:16:07.850Z",
+ "updated": "2026-12-02T18:20:25.171Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14339,6 +14339,26 @@
    "price": 56000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1795967203184,
+   "soundId": "lib:med_statue",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795967299919,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
    "q": "gold"
   },
   {
