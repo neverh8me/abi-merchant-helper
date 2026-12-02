@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:19:49.683Z",
+ "updated": "2026-12-02T23:11:15.111Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15599,6 +15599,16 @@
    "price": 200000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796080598761,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
