@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:18:16.084Z",
+ "updated": "2026-12-02T21:56:59.094Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16529,6 +16529,16 @@
    "price": 70000,
    "itemId": 408030004,
    "item": "Graphics Card",
+   "q": "gold"
+  },
+  {
+   "t": 1796200342409,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
    "q": "gold"
   },
   {
