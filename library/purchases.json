@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:46:57.932Z",
+ "updated": "2026-12-02T20:48:07.396Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16410,6 +16410,16 @@
    "itemId": 408020022,
    "item": "Acoustic Panel",
    "q": "blue"
+  },
+  {
+   "t": 1796181413108,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498060004,
+   "item": "Voice of Civilization Gold Record",
+   "q": "red"
   },
   {
    "t": 1796184656307,
