@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:54:46.822Z",
+ "updated": "2026-12-02T17:08:24.305Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16419,6 +16419,16 @@
    "price": 216000,
    "itemId": 408080019,
    "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796231229950,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   }
  ]
