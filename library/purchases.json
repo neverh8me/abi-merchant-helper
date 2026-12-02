@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:20:25.171Z",
+ "updated": "2026-12-02T18:45:38.014Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16470,6 +16470,36 @@
    "itemId": 498090001,
    "item": "Voss' Journal",
    "q": "gold"
+  },
+  {
+   "t": 1796231823162,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100001,
+   "item": "Gas Analyzer",
+   "q": "purple"
+  },
+  {
+   "t": 1796231828473,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796231833889,
+   "soundId": null,
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100001,
+   "item": "Gas Analyzer",
+   "q": "purple"
   }
  ]
 }
