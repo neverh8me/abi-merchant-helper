@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:15:53.496Z",
+ "updated": "2026-12-02T14:35:01.082Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -10932,6 +10932,16 @@
    "q": "gold"
   },
   {
+   "t": 1795639376549,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
+  },
+  {
    "t": 1795640692174,
    "soundId": null,
    "size": "",
@@ -11079,6 +11089,26 @@
    "price": 200000,
    "itemId": 408140024,
    "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1795653399844,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795653422280,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
@@ -13527,6 +13557,46 @@
    "size": "",
    "label": "Rare Mystery Cargo",
    "price": 376000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1795902899793,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1795902918730,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1795902923177,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
+   "t": 1795902940594,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
    "itemId": 498090001,
    "item": "Voss' Journal",
    "q": "gold"
