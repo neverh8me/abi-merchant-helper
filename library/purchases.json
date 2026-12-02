@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:56:59.094Z",
+ "updated": "2026-12-02T22:19:49.683Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16740,6 +16740,26 @@
    "itemId": 408050030,
    "item": "Pipe Cleaning Kit",
    "q": "purple"
+  },
+  {
+   "t": 1796237895297,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796237930988,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   }
  ]
 }
