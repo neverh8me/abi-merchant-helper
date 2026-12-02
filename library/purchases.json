@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:38:26.411Z",
+ "updated": "2026-12-02T20:11:14.672Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14029,6 +14029,46 @@
    "price": 480000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795933724899,
+   "soundId": null,
+   "size": "",
+   "label": "Household Items",
+   "price": 100000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1795933729371,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
+   "q": "gold"
+  },
+  {
+   "t": 1795933730743,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 30000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
+  },
+  {
+   "t": 1795935158624,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
