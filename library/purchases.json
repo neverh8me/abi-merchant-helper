@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:45:52.560Z",
+ "updated": "2026-12-02T11:14:25.159Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15640,6 +15640,66 @@
    "itemId": 498100003,
    "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
+  },
+  {
+   "t": 1796135569010,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1796135571817,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796135583358,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796135594131,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796135613299,
+   "soundId": "lib:small_metal_crisp",
+   "size": "1x1",
+   "label": "Uncommon Mystery Cargo",
+   "price": 189000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
+  },
+  {
+   "t": 1796135671279,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 189000,
+   "itemId": 408080004,
+   "item": "Gold Watch",
+   "q": "gold"
   },
   {
    "t": 1796137406166,
