@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:44:37.211Z",
+ "updated": "2026-12-03T16:52:18.018Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16670,6 +16670,26 @@
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
    "q": "gold"
+  },
+  {
+   "t": 1796211875783,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
+  },
+  {
+   "t": 1796211893077,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
   },
   {
    "t": 1796212362041,
