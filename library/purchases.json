@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:16:38.284Z",
+ "updated": "2026-12-03T12:32:42.057Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16962,6 +16962,26 @@
    "q": "gold"
   },
   {
+   "t": 1796284892953,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 30000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
+  },
+  {
+   "t": 1796288805710,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
    "t": 1796291226564,
    "soundId": null,
    "size": "",
@@ -16970,6 +16990,16 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1796291743170,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
   }
  ]
 }
