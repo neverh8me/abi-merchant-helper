@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:30:27.430Z",
+ "updated": "2026-12-03T17:58:02.075Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17292,6 +17292,16 @@
    "q": "gold"
   },
   {
+   "t": 1796298667133,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080039,
+   "item": "Majestic Sculpture",
+   "q": "red"
+  },
+  {
    "t": 1796300253446,
    "soundId": null,
    "size": "",
@@ -17310,6 +17320,16 @@
    "itemId": 498080005,
    "item": "Real Matrix",
    "q": "red"
+  },
+  {
+   "t": 1796314374391,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
   },
   {
    "t": 1796317423931,
