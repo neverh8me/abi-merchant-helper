@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:16:27.026Z",
+ "updated": "2026-12-03T08:47:13.050Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16849,6 +16849,16 @@
    "price": 250000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796262041593,
+   "soundId": "lib:small_metal_crisp",
+   "size": "1x1",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080054,
+   "item": "Gold Pen",
    "q": "gold"
   },
   {
