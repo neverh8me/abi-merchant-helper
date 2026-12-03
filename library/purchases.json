@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:10:27.636Z",
+ "updated": "2026-12-03T14:54:42.563Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16812,6 +16812,56 @@
    "q": "gold"
   },
   {
+   "t": 1796229192532,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796229232859,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796229328733,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1796229331640,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1796229345911,
+   "soundId": "lib:electronicdevice",
+   "size": "2x2",
+   "label": "",
+   "price": 56000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
    "t": 1796230434843,
    "soundId": null,
    "size": "",
@@ -16899,6 +16949,46 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796233382554,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1796233382558,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796233418399,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796233477396,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
    "q": "gold"
   },
   {
