@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:29:52.126Z",
+ "updated": "2026-12-03T00:34:43.190Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16199,6 +16199,16 @@
    "price": 250000,
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796151580289,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
    "q": "red"
   },
   {
