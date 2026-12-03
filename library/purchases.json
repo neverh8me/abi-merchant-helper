@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:33:04.449Z",
+ "updated": "2026-12-03T21:31:44.805Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17352,11 +17352,41 @@
    "q": "gold"
   },
   {
+   "t": 1796293174486,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
    "t": 1796293803585,
    "soundId": null,
    "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796295647275,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408060044,
+   "item": "Handheld Fill Light",
+   "q": "purple"
+  },
+  {
+   "t": 1796298321581,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
