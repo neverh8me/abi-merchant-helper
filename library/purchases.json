@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:18:16.797Z",
+ "updated": "2026-12-03T15:43:26.770Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16999,6 +16999,36 @@
    "price": 250000,
    "itemId": 408050030,
    "item": "Pipe Cleaning Kit",
+   "q": "purple"
+  },
+  {
+   "t": 1796237193118,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796237206749,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080050,
+   "item": "Jade Bracelet",
+   "q": "gold"
+  },
+  {
+   "t": 1796237222368,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
    "q": "purple"
   },
   {
