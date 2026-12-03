@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:52:49.945Z",
+ "updated": "2026-12-03T14:10:27.636Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15840,6 +15840,26 @@
    "itemId": 498070002,
    "item": "EEG",
    "q": "red"
+  },
+  {
+   "t": 1796122957388,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796122985880,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408060030,
+   "item": "Game Cartridge",
+   "q": "purple"
   },
   {
    "t": 1796124498367,
