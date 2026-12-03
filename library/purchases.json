@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:52:18.018Z",
+ "updated": "2026-12-03T17:26:22.929Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16839,6 +16839,26 @@
    "price": 216000,
    "itemId": 408080019,
    "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796228504020,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796228545525,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
