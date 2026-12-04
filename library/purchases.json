@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:33:03.709Z",
+ "updated": "2026-12-04T10:50:11.375Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17590,6 +17590,36 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796377737075,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
+  },
+  {
+   "t": 1796377804261,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250600,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
+  },
+  {
+   "t": 1796377816644,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   }
  ]
 }
