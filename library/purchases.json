@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:09:25.573Z",
+ "updated": "2026-12-04T13:16:14.769Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17490,6 +17490,46 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1796318689136,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796318763301,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796318763302,
+   "soundId": null,
+   "size": "",
+   "label": "Collectibles",
+   "price": 70000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796318763302,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
   },
   {
    "t": 1796324561265,
