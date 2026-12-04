@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:08:53.186Z",
+ "updated": "2026-12-04T22:09:03.909Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17819,6 +17819,26 @@
    "price": 56000,
    "itemId": 408050033,
    "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796325576109,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796325576111,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050026,
+   "item": "Hydraulic Wrench",
    "q": "gold"
   },
   {
