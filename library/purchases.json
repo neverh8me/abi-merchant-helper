@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:44:51.162Z",
+ "updated": "2026-12-04T21:05:15.110Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17049,6 +17049,16 @@
    "price": 56000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796230105323,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
