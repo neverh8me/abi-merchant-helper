@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:20:57.935Z",
+ "updated": "2026-12-04T19:52:44.829Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -15330,6 +15330,26 @@
    "itemId": 408140024,
    "item": "Laptop Computer",
    "q": "gold"
+  },
+  {
+   "t": 1796069314790,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 189000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796069324397,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796069723394,
