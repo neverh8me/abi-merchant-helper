@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:31:54.094Z",
+ "updated": "2026-12-04T02:13:15.630Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -16859,6 +16859,26 @@
    "price": 100000,
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1796228032960,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1796228072202,
+   "soundId": "lib:small_metal_crisp",
+   "size": "1x2",
+   "label": "",
+   "price": 15000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
