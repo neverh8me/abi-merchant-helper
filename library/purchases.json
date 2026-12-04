@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:56:15.059Z",
+ "updated": "2026-12-04T19:57:53.208Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17969,6 +17969,16 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796408882858,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408120010,
+   "item": "Military Radio",
    "q": "gold"
   }
  ]
