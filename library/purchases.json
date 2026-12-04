@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:52:44.829Z",
+ "updated": "2026-12-04T19:56:15.059Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17339,6 +17339,86 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796246366377,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 243000,
+   "itemId": 498010001,
+   "item": "Portable Fuel Canister",
+   "q": "purple"
+  },
+  {
+   "t": 1796246382948,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796246393848,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796246397565,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796246490913,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796246492410,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796246919379,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 216000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1796246940628,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080019,
+   "item": "Record Player",
    "q": "gold"
   },
   {
