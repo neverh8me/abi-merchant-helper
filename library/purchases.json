@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:45:26.399Z",
+ "updated": "2026-12-04T23:00:14.893Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18089,6 +18089,26 @@
    "price": 243000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796395970261,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796395985246,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
    "q": "gold"
   },
   {
