@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:32:23.540Z",
+ "updated": "2026-12-04T19:06:00.797Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17679,6 +17679,26 @@
    "price": 56000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796338571605,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 50000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1796338587753,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 50000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
