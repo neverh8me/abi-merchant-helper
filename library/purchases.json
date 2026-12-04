@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:00:07.223Z",
+ "updated": "2026-12-04T22:08:53.186Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17799,6 +17799,26 @@
    "price": 350000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796325546306,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1796325572703,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
