@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:54:25.608Z",
+ "updated": "2026-12-04T17:56:22.675Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17612,6 +17612,16 @@
    "q": "gold"
   },
   {
+   "t": 1796323801493,
+   "soundId": null,
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1796324561265,
    "soundId": null,
    "size": "",
@@ -17629,6 +17639,16 @@
    "price": 350000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796333654746,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
