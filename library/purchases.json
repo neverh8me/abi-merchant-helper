@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:39:16.640Z",
+ "updated": "2026-12-04T07:06:08.769Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17529,6 +17529,26 @@
    "price": 250000,
    "itemId": 408140022,
    "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1796365423566,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796365423567,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080001,
+   "item": "Gold Cheetah Statue",
    "q": "gold"
   }
  ]
