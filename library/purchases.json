@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:16:14.769Z",
+ "updated": "2026-12-04T13:19:48.724Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17670,6 +17670,16 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1796384555686,
+   "soundId": "lib:electronicdevice",
+   "size": "2x2",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
   }
  ]
 }
