@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:31:41.606Z",
+ "updated": "2026-12-05T21:23:16.536Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18949,6 +18949,26 @@
    "price": 250000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796505785531,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796505815734,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   }
  ]
