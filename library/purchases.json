@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:05:25.134Z",
+ "updated": "2026-12-05T07:25:26.965Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18260,6 +18260,36 @@
    "itemId": 408080030,
    "item": "Gold Cup",
    "q": "gold"
+  },
+  {
+   "t": 1796426420165,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796430587145,
+   "soundId": "lib:med_comp",
+   "size": "2x2",
+   "label": "",
+   "price": 100000,
+   "itemId": 408060043,
+   "item": "Film Stock",
+   "q": "gold"
+  },
+  {
+   "t": 1796432478040,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796437389936,
