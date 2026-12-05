@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:44:40.171Z",
+ "updated": "2026-12-05T13:25:41.863Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18429,6 +18429,16 @@
    "price": 70000,
    "itemId": 408030026,
    "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1796460622710,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
    "q": "gold"
   },
   {
