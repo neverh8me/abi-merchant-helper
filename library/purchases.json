@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:56:36.812Z",
+ "updated": "2026-12-05T14:46:58.507Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18469,6 +18469,36 @@
    "price": 70000,
    "itemId": 408030026,
    "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1796444284459,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1796451196008,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1796451210670,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
