@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:56:02.555Z",
+ "updated": "2026-12-05T13:56:36.812Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18072,6 +18072,16 @@
    "q": "gold"
   },
   {
+   "t": 1796376271091,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
    "t": 1796377737075,
    "soundId": null,
    "size": "",
@@ -18100,6 +18110,26 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1796380427507,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796380444486,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
   },
   {
    "t": 1796382169455,
