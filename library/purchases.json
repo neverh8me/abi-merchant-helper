@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:57:25.283Z",
+ "updated": "2026-12-05T18:33:50.986Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18569,6 +18569,16 @@
    "price": 100000,
    "itemId": 408060043,
    "item": "Film Stock",
+   "q": "gold"
+  },
+  {
+   "t": 1796431210892,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
