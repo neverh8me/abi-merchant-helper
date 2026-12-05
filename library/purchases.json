@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:27:49.807Z",
+ "updated": "2026-12-05T09:17:41.880Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18280,6 +18280,16 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1796417277911,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796418380857,
