@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:58:06.306Z",
+ "updated": "2026-12-05T17:01:01.406Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18830,6 +18830,16 @@
    "itemId": 408140022,
    "item": "Video Camera",
    "q": "gold"
+  },
+  {
+   "t": 1796476364972,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796481944959,
