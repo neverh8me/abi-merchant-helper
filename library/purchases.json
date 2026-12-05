@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:25:50.415Z",
+ "updated": "2026-12-05T15:28:51.048Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18620,6 +18620,16 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1796484516309,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
   }
  ]
 }
