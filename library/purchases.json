@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:45:05.580Z",
+ "updated": "2026-12-05T15:51:39.496Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -13412,6 +13412,36 @@
    "q": "red"
   },
   {
+   "t": 1795895492562,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1795895530691,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1795895583034,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1795895695188,
    "soundId": null,
    "size": "2x3",
@@ -13542,6 +13572,26 @@
    "q": "gold"
   },
   {
+   "t": 1795899935643,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1795899935646,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
    "t": 1795900146996,
    "soundId": null,
    "size": "",
@@ -13579,6 +13629,16 @@
    "price": 376000,
    "itemId": 498090001,
    "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1795902472004,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
    "q": "gold"
   },
   {
@@ -13850,6 +13910,16 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1795909403450,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408070013,
+   "item": "Insulin Pump",
+   "q": "gold"
   },
   {
    "t": 1795911171829,
@@ -14340,6 +14410,16 @@
    "itemId": 498060004,
    "item": "Voice of Civilization Gold Record",
    "q": "red"
+  },
+  {
+   "t": 1795964796702,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408070013,
+   "item": "Insulin Pump",
+   "q": "gold"
   },
   {
    "t": 1795965597036,
