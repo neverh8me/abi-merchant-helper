@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:01:01.406Z",
+ "updated": "2026-12-05T17:44:17.284Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18140,6 +18140,16 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1796364247309,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140021,
+   "item": "Data Cable",
+   "q": "purple"
   },
   {
    "t": 1796365423566,
