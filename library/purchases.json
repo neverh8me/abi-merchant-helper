@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:28:33.846Z",
+ "updated": "2026-12-06T17:33:58.828Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19399,6 +19399,36 @@
    "price": 270000,
    "itemId": 498080025,
    "item": "Double-Neck Lute",
+   "q": "red"
+  },
+  {
+   "t": 1796555608158,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
+  },
+  {
+   "t": 1796555784954,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796555784955,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
    "q": "red"
   },
   {
