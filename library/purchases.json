@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:12:31.379Z",
+ "updated": "2026-12-06T12:26:24.230Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17599,6 +17599,26 @@
    "price": 70000,
    "itemId": 498090001,
    "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1796253022050,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796253039891,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
