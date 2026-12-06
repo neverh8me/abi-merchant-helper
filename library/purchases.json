@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:19:11.847Z",
+ "updated": "2026-12-06T20:43:13.146Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18780,6 +18780,16 @@
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
+  },
+  {
+   "t": 1796419212254,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250600,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796419458612,
