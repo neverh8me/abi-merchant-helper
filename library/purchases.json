@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:12:01.527Z",
+ "updated": "2026-12-06T11:12:31.379Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19059,6 +19059,16 @@
    "price": 270000,
    "itemId": 408050033,
    "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796496922807,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
    "q": "gold"
   },
   {
