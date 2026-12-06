@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:31:11.957Z",
+ "updated": "2026-12-06T23:20:00.955Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -5579,6 +5579,16 @@
    "price": 250000,
    "itemId": 408140022,
    "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1795117951669,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
