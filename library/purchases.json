@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:47:01.710Z",
+ "updated": "2026-12-06T18:10:25.628Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18745,6 +18745,26 @@
    "t": 1796418442129,
    "soundId": null,
    "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1796418609235,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796418612293,
+   "soundId": null,
+   "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 270000,
    "itemId": 408080038,
