@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:03:14.487Z",
+ "updated": "2026-12-06T10:03:17.931Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18900,6 +18900,26 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1796471354533,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
+   "t": 1796471385475,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
   },
   {
    "t": 1796471861502,
