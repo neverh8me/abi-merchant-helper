@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:01:44.862Z",
+ "updated": "2026-12-06T15:18:42.589Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19310,6 +19310,16 @@
    "itemId": 408050033,
    "item": "Hydraulic Expander",
    "q": "gold"
+  },
+  {
+   "t": 1796553312037,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   },
   {
    "t": 1796563364511,
