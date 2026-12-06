@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:18:42.589Z",
+ "updated": "2026-12-06T16:36:49.461Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18630,6 +18630,46 @@
    "itemId": 408140001,
    "item": "Game Console",
    "q": "gold"
+  },
+  {
+   "t": 1796414187835,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 498070003,
+   "item": "Blood Glucose Meter Set",
+   "q": "gold"
+  },
+  {
+   "t": 1796414239276,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1796414255460,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796414333196,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 225000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   },
   {
    "t": 1796415330090,
