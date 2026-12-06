@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:49:13.909Z",
+ "updated": "2026-12-06T22:13:02.537Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -14810,6 +14810,26 @@
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
+  },
+  {
+   "t": 1795999064403,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1795999064407,
+   "soundId": "lib:big_wood",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   },
   {
    "t": 1796009983035,
