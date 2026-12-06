@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:22:48.966Z",
+ "updated": "2026-12-06T13:59:11.809Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18529,6 +18529,16 @@
    "price": 270000,
    "itemId": 498100001,
    "item": "Aerospace Navigator",
+   "q": "red"
+  },
+  {
+   "t": 1796407894732,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
   },
   {
