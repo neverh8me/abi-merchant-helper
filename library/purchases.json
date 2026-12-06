@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:18:32.292Z",
+ "updated": "2026-12-06T14:54:43.677Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18462,6 +18462,46 @@
    "q": "gold"
   },
   {
+   "t": 1796397773830,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796397782599,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1796397785962,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796397789527,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1796398090573,
    "soundId": null,
    "size": "",
@@ -18549,6 +18589,36 @@
    "price": 70000,
    "itemId": 408120010,
    "item": "Military Radio",
+   "q": "gold"
+  },
+  {
+   "t": 1796409284744,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796409284756,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1796409284756,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
@@ -18640,6 +18710,16 @@
    "itemId": 408080030,
    "item": "Gold Cup",
    "q": "gold"
+  },
+  {
+   "t": 1796423292445,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498060005,
+   "item": "Northern Stars Amber Drink",
+   "q": "red"
   },
   {
    "t": 1796426420165,
