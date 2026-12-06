@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:10:25.628Z",
+ "updated": "2026-12-06T19:27:51.582Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19229,6 +19229,26 @@
    "price": 250000,
    "itemId": 498020001,
    "item": "Arched Corrugated Steel Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796488206353,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1796488231980,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
