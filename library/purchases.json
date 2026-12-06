@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:26:56.331Z",
+ "updated": "2026-12-06T01:56:18.990Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17690,6 +17690,16 @@
    "itemId": 408120014,
    "item": "Radio",
    "q": "purple"
+  },
+  {
+   "t": 1796282666808,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "",
+   "price": 250000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
   },
   {
    "t": 1796284892953,
