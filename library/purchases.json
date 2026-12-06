@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:40:24.740Z",
+ "updated": "2026-12-06T05:25:01.630Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18989,6 +18989,16 @@
    "price": 250000,
    "itemId": 498020001,
    "item": "Arched Corrugated Steel Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796491276137,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
