@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:23:05.530Z",
+ "updated": "2026-12-07T12:06:45.924Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19840,6 +19840,26 @@
    "itemId": 408080028,
    "item": "Gold Cube",
    "q": "gold"
+  },
+  {
+   "t": 1796590894529,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1796592819413,
+   "soundId": "lib:big_wood",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   },
   {
    "t": 1796593348341,
