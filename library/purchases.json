@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:16:17.578Z",
+ "updated": "2026-12-07T20:16:37.198Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20250,6 +20250,16 @@
    "itemId": 498100006,
    "item": "Handheld Calculator",
    "q": "purple"
+  },
+  {
+   "t": 1796656171178,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
   },
   {
    "t": 1796656254662,
