@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:46:24.433Z",
+ "updated": "2026-12-07T16:56:48.132Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19590,6 +19590,66 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1796544602499,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796544613946,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408050001,
+   "item": "Electric Drill",
+   "q": "purple"
+  },
+  {
+   "t": 1796544613947,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250080,
+   "itemId": 408050001,
+   "item": "Electric Drill",
+   "q": "purple"
+  },
+  {
+   "t": 1796544633008,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 560000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796544657982,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796544681888,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1796545085783,
