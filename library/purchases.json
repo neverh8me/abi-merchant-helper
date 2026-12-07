@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:22:59.554Z",
+ "updated": "2026-12-07T19:46:14.185Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19280,6 +19280,16 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1796482534211,
+   "soundId": "lib:med_statue",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
   },
   {
    "t": 1796484516309,
