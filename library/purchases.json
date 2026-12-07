@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:46:14.185Z",
+ "updated": "2026-12-07T20:16:17.578Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20002,6 +20002,16 @@
    "q": "gold"
   },
   {
+   "t": 1796589451996,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
    "t": 1796590169588,
    "soundId": null,
    "size": "",
@@ -20020,6 +20030,16 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1796591311144,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796592819413,
