@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:02:47.844Z",
+ "updated": "2026-12-07T14:19:57.929Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19922,6 +19922,26 @@
    "q": "purple"
   },
   {
+   "t": 1796611076219,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498080010,
+   "item": "Heavenly Sphere",
+   "q": "red"
+  },
+  {
+   "t": 1796611166147,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1796613366972,
    "soundId": null,
    "size": "",
@@ -19930,6 +19950,16 @@
    "itemId": 408080030,
    "item": "Gold Cup",
    "q": "gold"
+  },
+  {
+   "t": 1796613874116,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796630393245,
