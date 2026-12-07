@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:56:42.716Z",
+ "updated": "2026-12-07T02:07:33.433Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19770,6 +19770,16 @@
    "itemId": 408080028,
    "item": "Gold Cube",
    "q": "gold"
+  },
+  {
+   "t": 1796609031514,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
