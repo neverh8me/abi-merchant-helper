@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:57:41.049Z",
+ "updated": "2026-12-07T21:21:57.027Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20149,6 +20149,36 @@
    "price": 70000,
    "itemId": 408050039,
    "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
+   "t": 1796633535955,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1796633547119,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120009,
+   "item": "Portable Transceiver",
+   "q": "purple"
+  },
+  {
+   "t": 1796633613937,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030025,
+   "item": "UPS Unit",
    "q": "gold"
   },
   {
