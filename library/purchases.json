@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:35:36.831Z",
+ "updated": "2026-12-07T16:25:39.405Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19739,6 +19739,16 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796563999677,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
    "q": "gold"
   },
   {
