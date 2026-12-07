@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:56:48.132Z",
+ "updated": "2026-12-07T17:09:54.006Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20089,6 +20089,16 @@
    "price": 250000,
    "itemId": 408080016,
    "item": "Stamp Album",
+   "q": "gold"
+  },
+  {
+   "t": 1796656254662,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   }
  ]
