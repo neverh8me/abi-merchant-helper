@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:19:57.929Z",
+ "updated": "2026-12-07T14:35:36.831Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19970,6 +19970,46 @@
    "itemId": 408050039,
    "item": "Blowtorch",
    "q": "gold"
+  },
+  {
+   "t": 1796645548040,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1796645580981,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796645589790,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408140022,
+   "item": "Video Camera",
+   "q": "gold"
+  },
+  {
+   "t": 1796649863622,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
   }
  ]
 }
