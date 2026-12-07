@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:08:44.425Z",
+ "updated": "2026-12-07T01:01:37.841Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18889,6 +18889,26 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796431223792,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796431229276,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408080013,
+   "item": "Gold Bracelet",
    "q": "gold"
   },
   {
