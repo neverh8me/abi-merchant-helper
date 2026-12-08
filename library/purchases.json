@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:21:45.707Z",
+ "updated": "2026-12-08T18:31:02.936Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20079,6 +20079,26 @@
    "price": 250000,
    "itemId": 408080014,
    "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796576603781,
+   "soundId": null,
+   "size": "",
+   "label": "Computer Parts",
+   "price": 20000,
+   "itemId": 408030004,
+   "item": "Graphics Card",
+   "q": "gold"
+  },
+  {
+   "t": 1796576603782,
+   "soundId": null,
+   "size": "",
+   "label": "Computer Parts",
+   "price": 20060,
+   "itemId": 408030004,
+   "item": "Graphics Card",
    "q": "gold"
   },
   {
