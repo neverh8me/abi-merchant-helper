@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:53:44.244Z",
+ "updated": "2026-12-08T00:41:09.070Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20322,6 +20322,26 @@
    "q": "gold"
   },
   {
+   "t": 1796659297166,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
+  },
+  {
+   "t": 1796659328778,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 270000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
    "t": 1796662705087,
    "soundId": null,
    "size": "",
@@ -20342,6 +20362,26 @@
    "q": "red"
   },
   {
+   "t": 1796673438962,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
+  },
+  {
+   "t": 1796673456285,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1796678829643,
    "soundId": null,
    "size": "",
@@ -20350,6 +20390,36 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796679990909,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498070003,
+   "item": "Blood Glucose Meter Set",
+   "q": "gold"
+  },
+  {
+   "t": 1796679997037,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796680006024,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
