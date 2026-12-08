@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:45:30.201Z",
+ "updated": "2026-12-08T13:14:13.321Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20639,6 +20639,16 @@
    "price": 70000,
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796709838537,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080014,
+   "item": "Porcelain",
    "q": "gold"
   },
   {
