@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:51:46.766Z",
+ "updated": "2026-12-08T21:33:06.569Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20919,6 +20919,16 @@
    "price": 250000,
    "itemId": 498100004,
    "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1796696448357,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 450000,
+   "itemId": 408050006,
+   "item": "Toolkit",
    "q": "purple"
   },
   {
