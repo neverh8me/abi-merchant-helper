@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:39:59.999Z",
+ "updated": "2026-12-08T17:06:04.749Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20840,6 +20840,16 @@
    "itemId": 408050033,
    "item": "Hydraulic Expander",
    "q": "gold"
+  },
+  {
+   "t": 1796746052425,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
   },
   {
    "t": 1796746607561,
