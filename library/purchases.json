@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:06:04.749Z",
+ "updated": "2026-12-08T17:58:39.868Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20869,6 +20869,16 @@
    "price": 270000,
    "itemId": 408140024,
    "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1796749606127,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
    "q": "gold"
   }
  ]
