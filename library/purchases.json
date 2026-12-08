@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:22:34.118Z",
+ "updated": "2026-12-08T16:35:23.093Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20800,6 +20800,36 @@
    "itemId": 408120014,
    "item": "Radio",
    "q": "purple"
+  },
+  {
+   "t": 1796742485292,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796746607561,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1796746607562,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
   }
  ]
 }
