@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:33:42.169Z",
+ "updated": "2026-12-08T15:53:10.922Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -17542,6 +17542,36 @@
    "q": "gold"
   },
   {
+   "t": 1796239723978,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 358000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796239731529,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
+  },
+  {
+   "t": 1796239750054,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
    "t": 1796240326323,
    "soundId": null,
    "size": "",
@@ -17580,6 +17610,16 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1796242650280,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1796242930745,
