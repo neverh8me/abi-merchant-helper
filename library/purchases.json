@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:47:35.960Z",
+ "updated": "2026-12-08T20:51:46.766Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20239,6 +20239,16 @@
    "price": 70000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796598206296,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
