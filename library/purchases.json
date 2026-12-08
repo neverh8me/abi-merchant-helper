@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:21:31.844Z",
+ "updated": "2026-12-08T20:06:48.439Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21060,6 +21060,26 @@
    "itemId": 408140001,
    "item": "Game Console",
    "q": "gold"
+  },
+  {
+   "t": 1796754779943,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100005,
+   "item": "Handheld Salinity Meter",
+   "q": "gold"
+  },
+  {
+   "t": 1796754842794,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   }
  ]
 }
