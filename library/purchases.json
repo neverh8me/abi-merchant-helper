@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:14:13.321Z",
+ "updated": "2026-12-08T14:28:18.708Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20460,6 +20460,26 @@
    "itemId": 498100006,
    "item": "Handheld Calculator",
    "q": "purple"
+  },
+  {
+   "t": 1796662390629,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796662506847,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140001,
+   "item": "Game Console",
+   "q": "gold"
   },
   {
    "t": 1796662705087,
