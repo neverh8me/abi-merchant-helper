@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:56:31.074Z",
+ "updated": "2026-12-09T23:07:46.370Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21769,6 +21769,16 @@
    "price": 270600,
    "itemId": 408080008,
    "item": "Gold Lion Statue",
+   "q": "red"
+  },
+  {
+   "t": 1796815174855,
+   "soundId": "lib:med_statue",
+   "size": "2x2",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
    "q": "red"
   },
   {
