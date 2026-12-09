@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:32:52.584Z",
+ "updated": "2026-12-09T15:49:28.358Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19550,6 +19550,26 @@
    "itemId": 408100011,
    "item": "Antenna",
    "q": "gold"
+  },
+  {
+   "t": 1796489726838,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796490937568,
+   "soundId": null,
+   "size": "2x3",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408080039,
+   "item": "Majestic Sculpture",
+   "q": "red"
   },
   {
    "t": 1796491276137,
