@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:17:05.022Z",
+ "updated": "2026-12-09T12:30:08.749Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20532,6 +20532,16 @@
    "q": "gold"
   },
   {
+   "t": 1796649575170,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
    "t": 1796649863622,
    "soundId": null,
    "size": "",
@@ -20650,6 +20660,16 @@
    "itemId": 498100006,
    "item": "Handheld Calculator",
    "q": "purple"
+  },
+  {
+   "t": 1796660218472,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050039,
+   "item": "Blowtorch",
+   "q": "gold"
   },
   {
    "t": 1796662390629,
