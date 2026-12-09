@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:46:42.160Z",
+ "updated": "2026-12-09T23:52:41.576Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21760,6 +21760,16 @@
    "itemId": 408080039,
    "item": "Majestic Sculpture",
    "q": "red"
+  },
+  {
+   "t": 1796783591461,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 50000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
   },
   {
    "t": 1796791763682,
