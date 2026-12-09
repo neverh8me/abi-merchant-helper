@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:48:39.836Z",
+ "updated": "2026-12-09T07:40:30.395Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21200,6 +21200,16 @@
    "itemId": 498080001,
    "item": "Gilded Cage Music Box",
    "q": "red"
+  },
+  {
+   "t": 1796746214073,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
   },
   {
    "t": 1796746607561,
