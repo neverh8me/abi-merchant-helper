@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:29:23.984Z",
+ "updated": "2026-12-09T02:32:08.901Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21300,6 +21300,16 @@
    "itemId": 498140003,
    "item": "Capsule TV",
    "q": "red"
+  },
+  {
+   "t": 1796780420752,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   }
  ]
 }
