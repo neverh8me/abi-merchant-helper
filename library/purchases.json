@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:34:01.182Z",
+ "updated": "2026-12-09T18:05:07.460Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21412,6 +21412,26 @@
    "q": "gold"
   },
   {
+   "t": 1796754181280,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796754276866,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1796754346660,
    "soundId": null,
    "size": "",
@@ -21479,6 +21499,26 @@
    "price": 350000,
    "itemId": 408080014,
    "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796756237814,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1796756323656,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
