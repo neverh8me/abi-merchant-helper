@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:05:07.460Z",
+ "updated": "2026-12-09T18:13:28.886Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21719,6 +21719,56 @@
    "price": 168000,
    "itemId": 408080028,
    "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796826848016,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1796828606487,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1796828669922,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796828687929,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
+   "t": 1796828784076,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   }
  ]
