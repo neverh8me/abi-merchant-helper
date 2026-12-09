@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:16:09.026Z",
+ "updated": "2026-12-09T01:52:15.911Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21260,6 +21260,16 @@
    "itemId": 408080014,
    "item": "Porcelain",
    "q": "gold"
+  },
+  {
+   "t": 1796779039663,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
   }
  ]
 }
