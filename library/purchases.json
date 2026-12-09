@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:09:18.789Z",
+ "updated": "2026-12-09T17:34:01.182Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -18580,6 +18580,16 @@
    "itemId": 408060054,
    "item": "Lute",
    "q": "purple"
+  },
+  {
+   "t": 1796393589318,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080008,
+   "item": "Gold Lion Statue",
+   "q": "red"
   },
   {
    "t": 1796395779970,
