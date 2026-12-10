@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:14:09.580Z",
+ "updated": "2026-12-10T17:31:03.828Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22540,6 +22540,26 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1796909635149,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1796909642489,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
   },
   {
    "t": 1796913747089,
