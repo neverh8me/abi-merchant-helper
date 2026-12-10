@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:17:10.563Z",
+ "updated": "2026-12-10T19:21:31.820Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22459,6 +22459,16 @@
    "price": 350000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796853576769,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
    "q": "gold"
   },
   {
