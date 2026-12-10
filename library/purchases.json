@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:20:19.193Z",
+ "updated": "2026-12-10T13:48:59.578Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20969,6 +20969,26 @@
    "price": 216000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796671946021,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1796672051970,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
    "q": "gold"
   },
   {
