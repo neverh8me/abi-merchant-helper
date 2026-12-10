@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:06:42.549Z",
+ "updated": "2026-12-10T00:18:50.108Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21960,6 +21960,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796861861974,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
