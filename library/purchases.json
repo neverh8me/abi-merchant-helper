@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:22:30.117Z",
+ "updated": "2026-12-10T15:24:43.136Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22229,6 +22229,16 @@
    "price": 200000,
    "itemId": 408090019,
    "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1796842205751,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
