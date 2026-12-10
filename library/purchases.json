@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:07:14.902Z",
+ "updated": "2026-12-10T23:13:40.112Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22619,6 +22619,16 @@
    "price": 70000,
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1796909677485,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
