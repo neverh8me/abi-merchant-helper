@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:59:54.150Z",
+ "updated": "2026-12-10T16:04:15.594Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21482,6 +21482,26 @@
    "q": "gold"
   },
   {
+   "t": 1796748180961,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 498060004,
+   "item": "Voice of Civilization Gold Record",
+   "q": "red"
+  },
+  {
+   "t": 1796748180962,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
    "t": 1796748739806,
    "soundId": null,
    "size": "",
@@ -21510,6 +21530,16 @@
    "itemId": 498060003,
    "item": "Quantum 2000 Toy Robot",
    "q": "red"
+  },
+  {
+   "t": 1796750331436,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
+   "q": "gold"
   },
   {
    "t": 1796752092759,
