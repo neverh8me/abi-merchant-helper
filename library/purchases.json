@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:27:03.883Z",
+ "updated": "2026-12-10T06:31:17.677Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21842,6 +21842,16 @@
    "q": "purple"
   },
   {
+   "t": 1796802174010,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
    "t": 1796803300206,
    "soundId": null,
    "size": "",
@@ -21900,6 +21910,16 @@
    "itemId": 408080013,
    "item": "Gold Bracelet",
    "q": "gold"
+  },
+  {
+   "t": 1796823303991,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1796824741978,
@@ -21989,6 +22009,36 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796845154642,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
+   "q": "gold"
+  },
+  {
+   "t": 1796845165229,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1796845170587,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
