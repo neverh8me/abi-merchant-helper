@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:38:41.065Z",
+ "updated": "2026-12-10T11:13:58.774Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21929,6 +21929,26 @@
    "price": 440000,
    "itemId": 408080041,
    "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1796820947054,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1796820950743,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498100001,
+   "item": "Aerospace Navigator",
    "q": "red"
   },
   {
