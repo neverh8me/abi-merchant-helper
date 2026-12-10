@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:33:10.646Z",
+ "updated": "2026-12-10T19:33:55.155Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22690,6 +22690,36 @@
    "itemId": 498080002,
    "item": "Phaethon's Clock",
    "q": "red"
+  },
+  {
+   "t": 1796923939220,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796923967807,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70080,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1796923979089,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270080,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
   }
  ]
 }
