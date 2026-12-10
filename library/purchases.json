@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:52:44.144Z",
+ "updated": "2026-12-10T21:07:14.902Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22739,6 +22739,16 @@
    "price": 270080,
    "itemId": 408050033,
    "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796926362372,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 570000,
+   "itemId": 408030028,
+   "item": "Vector Processor",
    "q": "gold"
   },
   {
