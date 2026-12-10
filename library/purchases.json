@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:14:21.226Z",
+ "updated": "2026-12-10T18:27:03.833Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22540,6 +22540,16 @@
    "itemId": 408040004,
    "item": "Car Battery",
    "q": "gold"
+  },
+  {
+   "t": 1796903968311,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
   },
   {
    "t": 1796905447307,
