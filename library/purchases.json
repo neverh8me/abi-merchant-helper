@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:10:47.490Z",
+ "updated": "2026-12-10T17:14:09.580Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22590,6 +22590,26 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796920004857,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1796920007913,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080002,
+   "item": "Phaethon's Clock",
+   "q": "red"
   }
  ]
 }
