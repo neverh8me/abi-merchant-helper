@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:19:15.996Z",
+ "updated": "2026-12-11T03:55:33.474Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22587,6 +22587,16 @@
    "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796871717072,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
