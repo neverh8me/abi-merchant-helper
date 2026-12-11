@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:47:27.766Z",
+ "updated": "2026-12-11T02:55:14.842Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20292,6 +20292,26 @@
    "q": "red"
   },
   {
+   "t": 1796585630206,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
+   "t": 1796585752406,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1796587135410,
    "soundId": null,
    "size": "",
@@ -20322,6 +20342,16 @@
    "q": "gold"
   },
   {
+   "t": 1796590120711,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
    "t": 1796590169588,
    "soundId": null,
    "size": "",
@@ -20329,6 +20359,16 @@
    "price": 210000,
    "itemId": 408080028,
    "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1796590208307,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
    "q": "gold"
   },
   {
