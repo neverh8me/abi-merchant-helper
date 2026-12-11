@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:01:51.920Z",
+ "updated": "2026-12-11T15:05:23.838Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22902,6 +22902,26 @@
    "q": "red"
   },
   {
+   "t": 1796915849066,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796915870620,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
    "t": 1796915900964,
    "soundId": null,
    "size": "",
@@ -23062,6 +23082,16 @@
    "q": "gold"
   },
   {
+   "t": 1796930756517,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
    "t": 1796934409463,
    "soundId": null,
    "size": "",
@@ -23092,6 +23122,26 @@
    "q": "purple"
   },
   {
+   "t": 1796936463936,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1796941088311,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1796941835733,
    "soundId": "lib:med_wood",
    "size": "2x2",
@@ -23109,6 +23159,16 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796946356531,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
