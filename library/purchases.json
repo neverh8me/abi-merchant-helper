@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:46:27.653Z",
+ "updated": "2026-12-11T12:51:57.430Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21909,6 +21909,16 @@
    "price": 70000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1796767355049,
+   "soundId": null,
+   "size": "",
+   "label": "Household Items",
+   "price": 100000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
    "q": "gold"
   },
   {
