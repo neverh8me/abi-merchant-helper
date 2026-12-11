@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:23:10.782Z",
+ "updated": "2026-12-11T16:55:24.221Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23239,6 +23239,16 @@
    "price": 200000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1796980877368,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
