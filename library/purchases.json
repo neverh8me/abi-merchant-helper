@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:42:00.624Z",
+ "updated": "2026-12-11T08:51:02.111Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -22869,6 +22869,26 @@
    "price": 250000,
    "itemId": 498080002,
    "item": "Phaethon's Clock",
+   "q": "red"
+  },
+  {
+   "t": 1796922719037,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1796922761721,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
    "q": "red"
   },
   {
