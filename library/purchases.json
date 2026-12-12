@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:01:11.821Z",
+ "updated": "2026-12-12T19:16:04.298Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23790,6 +23790,26 @@
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
    "q": "red"
+  },
+  {
+   "t": 1797086631628,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1797086649534,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   },
   {
    "t": 1797088136094,
