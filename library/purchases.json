@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:56:07.116Z",
+ "updated": "2026-12-12T18:04:49.002Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23610,6 +23610,26 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1797017645561,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797017645562,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 24000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
   },
   {
    "t": 1797017645924,
