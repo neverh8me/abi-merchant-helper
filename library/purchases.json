@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:36:22.844Z",
+ "updated": "2026-12-12T10:49:23.129Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23449,6 +23449,16 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797006207667,
+   "soundId": "lib:small_metal_blunt",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
    "q": "gold"
   },
   {
