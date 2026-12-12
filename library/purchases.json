@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:43:09.608Z",
+ "updated": "2026-12-12T15:29:40.447Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23500,6 +23500,26 @@
    "itemId": 408080049,
    "item": "Raw Diamond Ore",
    "q": "gold"
+  },
+  {
+   "t": 1797009115790,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
+   "t": 1797009123850,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1797013208598,
