@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:53:35.310Z",
+ "updated": "2026-12-12T06:27:40.014Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23492,6 +23492,26 @@
    "q": "gold"
   },
   {
+   "t": 1797017642680,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797017645924,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 24000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
+  },
+  {
    "t": 1797019742090,
    "soundId": null,
    "size": "",
@@ -23500,6 +23520,26 @@
    "itemId": 498080005,
    "item": "Real Matrix",
    "q": "red"
+  },
+  {
+   "t": 1797020203220,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1797020209669,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
   },
   {
    "t": 1797028381781,
