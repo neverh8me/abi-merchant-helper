@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:19:20.213Z",
+ "updated": "2026-12-12T18:19:45.570Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23790,6 +23790,16 @@
    "itemId": 408100011,
    "item": "Antenna",
    "q": "gold"
+  },
+  {
+   "t": 1797098775511,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
   }
  ]
 }
