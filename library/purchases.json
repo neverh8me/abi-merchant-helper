@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:37:32.150Z",
+ "updated": "2026-12-13T15:26:42.484Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24440,6 +24440,16 @@
    "itemId": 408080008,
    "item": "Gold Lion Statue",
    "q": "red"
+  },
+  {
+   "t": 1797156891507,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1797161274064,
