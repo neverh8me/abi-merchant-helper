@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:08:49.436Z",
+ "updated": "2026-12-13T03:58:34.164Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23959,6 +23959,16 @@
    "price": 200000,
    "itemId": 498070002,
    "item": "EEG",
+   "q": "red"
+  },
+  {
+   "t": 1797102166434,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
   },
   {
