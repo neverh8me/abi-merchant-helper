@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:39:17.504Z",
+ "updated": "2026-12-13T20:22:22.976Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24529,6 +24529,16 @@
    "price": 250000,
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1797192229327,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
    "q": "gold"
   }
  ]
