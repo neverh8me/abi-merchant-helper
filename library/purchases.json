@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:46:54.536Z",
+ "updated": "2026-12-13T11:51:18.049Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23692,6 +23692,26 @@
    "q": "purple"
   },
   {
+   "t": 1797017662070,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
+  },
+  {
+   "t": 1797017664118,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498120003,
+   "item": "T-147 Individual Communication Device",
+   "q": "gold"
+  },
+  {
    "t": 1797017780694,
    "soundId": null,
    "size": "",
@@ -23730,6 +23750,76 @@
    "itemId": 498090002,
    "item": "Space Boy Comic",
    "q": "purple"
+  },
+  {
+   "t": 1797020600678,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1797020600680,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
+  },
+  {
+   "t": 1797020600680,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 498120003,
+   "item": "T-147 Individual Communication Device",
+   "q": "gold"
+  },
+  {
+   "t": 1797020632367,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498120003,
+   "item": "T-147 Individual Communication Device",
+   "q": "gold"
+  },
+  {
+   "t": 1797020759504,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797020759506,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408030025,
+   "item": "UPS Unit",
+   "q": "gold"
+  },
+  {
+   "t": 1797020759506,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 32000,
+   "itemId": 498070013,
+   "item": "Mutated Tissue Mass",
+   "q": "gold"
   },
   {
    "t": 1797023229600,
