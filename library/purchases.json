@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:40:50.142Z",
+ "updated": "2026-12-13T21:50:28.235Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24542,6 +24542,16 @@
    "q": "gold"
   },
   {
+   "t": 1797145354533,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
+  },
+  {
    "t": 1797146671863,
    "soundId": null,
    "size": "",
@@ -24550,6 +24560,26 @@
    "itemId": 408080008,
    "item": "Gold Lion Statue",
    "q": "red"
+  },
+  {
+   "t": 1797147454925,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1797147543957,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   },
   {
    "t": 1797156891507,
