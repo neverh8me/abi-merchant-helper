@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:34:43.124Z",
+ "updated": "2026-12-13T21:35:39.336Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24340,6 +24340,16 @@
    "itemId": 498090001,
    "item": "Voss' Journal",
    "q": "gold"
+  },
+  {
+   "t": 1797116265493,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
   },
   {
    "t": 1797117539488,
