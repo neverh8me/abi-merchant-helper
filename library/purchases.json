@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:34:06.589Z",
+ "updated": "2026-12-13T14:37:32.150Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23979,6 +23979,16 @@
    "price": 70000,
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1797073695534,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498140001,
+   "item": "Prototype Calculation Module",
    "q": "red"
   },
   {
