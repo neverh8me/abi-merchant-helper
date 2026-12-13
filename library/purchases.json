@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:57:01.763Z",
+ "updated": "2026-12-13T23:25:38.617Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24679,6 +24679,16 @@
    "price": 63000,
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1797201039447,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408140019,
+   "item": "Gold Phone",
    "q": "gold"
   }
  ]
