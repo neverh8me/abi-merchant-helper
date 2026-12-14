@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:19:28.458Z",
+ "updated": "2026-12-14T11:19:54.710Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25099,6 +25099,16 @@
    "price": 200000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797244735784,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   }
  ]
