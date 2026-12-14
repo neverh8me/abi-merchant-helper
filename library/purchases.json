@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:29:20.960Z",
+ "updated": "2026-12-14T19:07:17.880Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24852,6 +24852,16 @@
    "q": "gold"
   },
   {
+   "t": 1797165428856,
+   "soundId": "lib:med_metal_crisp",
+   "size": "2x3",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
    "t": 1797165443442,
    "soundId": null,
    "size": "",
@@ -24952,6 +24962,16 @@
    "q": "gold"
   },
   {
+   "t": 1797169984648,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1797169988695,
    "soundId": null,
    "size": "",
@@ -24962,6 +24982,16 @@
    "q": "gold"
   },
   {
+   "t": 1797169997466,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
+  },
+  {
    "t": 1797170032897,
    "soundId": null,
    "size": "",
@@ -24969,6 +24999,16 @@
    "price": 200000,
    "itemId": 408140024,
    "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1797170079527,
+   "soundId": null,
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
    "q": "gold"
   },
   {
@@ -25050,6 +25090,26 @@
    "itemId": 408080028,
    "item": "Gold Cube",
    "q": "gold"
+  },
+  {
+   "t": 1797178209542,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
+  },
+  {
+   "t": 1797178209542,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1797178389060,
