@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:27:25.530Z",
+ "updated": "2026-12-14T23:19:45.147Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25362,6 +25362,16 @@
    "q": "gold"
   },
   {
+   "t": 1797195917742,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
    "t": 1797197108892,
    "soundId": null,
    "size": "",
@@ -25490,6 +25500,26 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1797202208099,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408080033,
+   "item": "Vintage Typewriter",
+   "q": "gold"
+  },
+  {
+   "t": 1797202208099,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
   },
   {
    "t": 1797203890406,
