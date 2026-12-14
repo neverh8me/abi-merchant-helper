@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:57:36.663Z",
+ "updated": "2026-12-14T12:03:30.306Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24890,6 +24890,46 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1797183245772,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
+  },
+  {
+   "t": 1797183274175,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1797183284901,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797183295027,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140021,
+   "item": "Data Cable",
+   "q": "purple"
   },
   {
    "t": 1797186373411,
