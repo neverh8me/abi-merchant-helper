@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:00:43.583Z",
+ "updated": "2026-12-14T14:03:51.197Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25220,6 +25220,16 @@
    "itemId": 408080022,
    "item": "Spur",
    "q": "blue"
+  },
+  {
+   "t": 1797218574259,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498100001,
+   "item": "Aerospace Navigator",
+   "q": "red"
   },
   {
    "t": 1797233278447,
