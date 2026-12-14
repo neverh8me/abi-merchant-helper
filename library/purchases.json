@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:11:48.336Z",
+ "updated": "2026-12-14T20:43:26.791Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25550,6 +25550,16 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1797259973790,
+   "soundId": "lib:necklace",
+   "size": "2x2",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080029,
+   "item": "Gem Necklace",
+   "q": "red"
   },
   {
    "t": 1797262153302,
