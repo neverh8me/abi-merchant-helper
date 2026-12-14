@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:23:45.505Z",
+ "updated": "2026-12-14T07:02:39.527Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24749,6 +24749,16 @@
    "price": 40000,
    "itemId": 408140019,
    "item": "Gold Phone",
+   "q": "gold"
+  },
+  {
+   "t": 1797234649790,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
    "q": "gold"
   }
  ]
