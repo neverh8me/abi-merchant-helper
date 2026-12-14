@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:48:59.964Z",
+ "updated": "2026-12-14T21:01:35.165Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25162,6 +25162,16 @@
    "q": "purple"
   },
   {
+   "t": 1797180890388,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120009,
+   "item": "Portable Transceiver",
+   "q": "purple"
+  },
+  {
    "t": 1797182215180,
    "soundId": null,
    "size": "",
@@ -25219,6 +25229,16 @@
    "price": 168000,
    "itemId": 408080028,
    "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1797184653390,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
