@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:32:13.026Z",
+ "updated": "2026-12-14T16:43:48.456Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25012,6 +25012,16 @@
    "q": "gold"
   },
   {
+   "t": 1797178071662,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
    "t": 1797178450729,
    "soundId": null,
    "size": "",
@@ -25020,6 +25030,16 @@
    "itemId": 408140022,
    "item": "Video Camera",
    "q": "gold"
+  },
+  {
+   "t": 1797180307404,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
   },
   {
    "t": 1797182215180,
