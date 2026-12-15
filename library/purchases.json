@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:57:25.571Z",
+ "updated": "2026-12-15T09:05:12.949Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25970,6 +25970,36 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1797278187105,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100002,
+   "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1797278228575,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060003,
+   "item": "Quantum 2000 Toy Robot",
+   "q": "red"
+  },
+  {
+   "t": 1797278428089,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060003,
+   "item": "Quantum 2000 Toy Robot",
+   "q": "red"
   }
  ]
 }
