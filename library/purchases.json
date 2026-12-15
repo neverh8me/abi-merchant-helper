@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:29:23.738Z",
+ "updated": "2026-12-15T08:57:25.571Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -25819,6 +25819,36 @@
    "price": 70000,
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1797257535826,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1797257544664,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
+   "t": 1797257553171,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
