@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:17:58.116Z",
+ "updated": "2026-12-15T22:46:36.780Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26229,6 +26229,36 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1797286175106,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1797286176165,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797286206099,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
    "q": "gold"
   },
   {
