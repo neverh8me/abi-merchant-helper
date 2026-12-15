@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:08:28.944Z",
+ "updated": "2026-12-15T14:44:58.563Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26150,6 +26150,36 @@
    "itemId": 498060003,
    "item": "Quantum 2000 Toy Robot",
    "q": "red"
+  },
+  {
+   "t": 1797328040457,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1797328049452,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408060044,
+   "item": "Handheld Fill Light",
+   "q": "purple"
+  },
+  {
+   "t": 1797328104070,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   },
   {
    "t": 1797328184026,
