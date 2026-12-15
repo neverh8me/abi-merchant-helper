@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:54:56.380Z",
+ "updated": "2026-12-15T12:25:46.612Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26149,6 +26149,26 @@
    "price": 250000,
    "itemId": 498100004,
    "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1797334033487,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797334036471,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408050006,
+   "item": "Toolkit",
    "q": "purple"
   }
  ]
