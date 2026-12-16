@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:57:40.275Z",
+ "updated": "2026-12-16T20:07:46.591Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27079,6 +27079,16 @@
    "price": 270000,
    "itemId": 408040004,
    "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1797449684548,
+   "soundId": "lib:small_glass",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
    "q": "gold"
   }
  ]
