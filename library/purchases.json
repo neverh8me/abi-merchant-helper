@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:44:20.432Z",
+ "updated": "2026-12-16T08:10:25.490Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26530,6 +26530,16 @@
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
    "q": "gold"
+  },
+  {
+   "t": 1797407138157,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
