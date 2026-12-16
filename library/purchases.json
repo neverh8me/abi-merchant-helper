@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:43:19.940Z",
+ "updated": "2026-12-16T17:45:06.661Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26930,6 +26930,36 @@
    "itemId": 498090001,
    "item": "Voss' Journal",
    "q": "gold"
+  },
+  {
+   "t": 1797442163412,
+   "soundId": "lib:small_metal_blunt",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1797442199506,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408060044,
+   "item": "Handheld Fill Light",
+   "q": "purple"
+  },
+  {
+   "t": 1797442217523,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   }
  ]
 }
