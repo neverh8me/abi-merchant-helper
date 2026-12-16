@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:15:27.827Z",
+ "updated": "2026-12-16T16:23:37.417Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26572,6 +26572,46 @@
    "q": "gold"
   },
   {
+   "t": 1797343755725,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797343774642,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1797343803943,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797343806033,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050026,
+   "item": "Hydraulic Wrench",
+   "q": "gold"
+  },
+  {
    "t": 1797344227481,
    "soundId": "lib:med_statue",
    "size": "2x2",
@@ -26592,6 +26632,16 @@
    "q": "gold"
   },
   {
+   "t": 1797350515090,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1797351160185,
    "soundId": "lib:small_metal_crisp",
    "size": "2x2",
@@ -26600,6 +26650,46 @@
    "itemId": 498080002,
    "item": "Phaethon's Clock",
    "q": "red"
+  },
+  {
+   "t": 1797353087807,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797353118960,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1797353133190,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1797353139371,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
   },
   {
    "t": 1797353877323,
