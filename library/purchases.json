@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:00:45.936Z",
+ "updated": "2026-12-16T00:01:39.207Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23130,6 +23130,16 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1796919308837,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
   },
   {
    "t": 1796920004857,
