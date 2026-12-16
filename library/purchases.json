@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:07:46.591Z",
+ "updated": "2026-12-16T20:11:54.205Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -21232,6 +21232,26 @@
    "q": "red"
   },
   {
+   "t": 1796676159606,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796677212536,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
    "t": 1796678506555,
    "soundId": null,
    "size": "",
@@ -21712,6 +21732,26 @@
    "q": "gold"
   },
   {
+   "t": 1796751318124,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796751331600,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1796752092759,
    "soundId": null,
    "size": "",
@@ -21730,6 +21770,26 @@
    "itemId": 408140001,
    "item": "Game Console",
    "q": "gold"
+  },
+  {
+   "t": 1796753019528,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796753031521,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1796753087983,
@@ -22519,6 +22579,26 @@
    "price": 260000,
    "itemId": 408120013,
    "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796835750028,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796835756803,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
   },
   {
@@ -26262,6 +26342,16 @@
    "q": "red"
   },
   {
+   "t": 1797276621196,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 450000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1797278187105,
    "soundId": null,
    "size": "",
@@ -26329,6 +26419,26 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1797280253230,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 450000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797280285961,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408100011,
+   "item": "Antenna",
    "q": "gold"
   },
   {
@@ -26692,6 +26802,16 @@
    "q": "red"
   },
   {
+   "t": 1797351906475,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1797353064769,
    "soundId": null,
    "size": "",
@@ -26809,6 +26929,26 @@
    "price": 350000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797362789558,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797362837750,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
