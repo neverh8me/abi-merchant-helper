@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:17:59.279Z",
+ "updated": "2026-12-16T16:15:27.827Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26770,6 +26770,16 @@
    "itemId": 408100002,
    "item": "Air Tightness Tester",
    "q": "purple"
+  },
+  {
+   "t": 1797439500885,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
   }
  ]
 }
