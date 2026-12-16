@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:16:33.405Z",
+ "updated": "2026-12-16T22:09:15.397Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27059,6 +27059,16 @@
    "price": 250000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797369582994,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
