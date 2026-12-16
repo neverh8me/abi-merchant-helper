@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:46:36.780Z",
+ "updated": "2026-12-16T00:00:45.936Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26259,6 +26259,46 @@
    "price": 225000,
    "itemId": 408090019,
    "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1797292065110,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1797294660652,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 30000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
+  },
+  {
+   "t": 1797294708740,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1797294765692,
+   "soundId": null,
+   "size": "2x3",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
