@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:44:10.193Z",
+ "updated": "2026-12-17T12:50:20.504Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27722,6 +27722,46 @@
    "q": "purple"
   },
   {
+   "t": 1797450937648,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70080,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1797452675650,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1797452707877,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1797452773150,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1797454698538,
    "soundId": null,
    "size": "",
@@ -27729,6 +27769,36 @@
    "price": 250000,
    "itemId": 498070012,
    "item": "Blocker Injector",
+   "q": "gold"
+  },
+  {
+   "t": 1797455134891,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1797455134892,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797455134892,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70600,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
