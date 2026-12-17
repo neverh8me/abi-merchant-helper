@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:01:50.970Z",
+ "updated": "2026-12-17T12:25:16.890Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27172,6 +27172,16 @@
    "q": "gold"
   },
   {
+   "t": 1797358186047,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1797358186321,
    "soundId": null,
    "size": "",
@@ -27190,6 +27200,16 @@
    "itemId": 408050030,
    "item": "Pipe Cleaning Kit",
    "q": "purple"
+  },
+  {
+   "t": 1797360821132,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
   },
   {
    "t": 1797362482982,
