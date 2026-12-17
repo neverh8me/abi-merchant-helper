@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:09:15.397Z",
+ "updated": "2026-12-17T00:07:46.896Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27220,6 +27220,16 @@
    "itemId": 408100002,
    "item": "Air Tightness Tester",
    "q": "purple"
+  },
+  {
+   "t": 1797429144628,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
   },
   {
    "t": 1797438217687,
