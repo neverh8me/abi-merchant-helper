@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:49:32.757Z",
+ "updated": "2026-12-17T21:09:39.752Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28310,6 +28310,26 @@
    "itemId": 408060044,
    "item": "Handheld Fill Light",
    "q": "purple"
+  },
+  {
+   "t": 1797540825028,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797540825029,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   }
  ]
 }
