@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:35:16.401Z",
+ "updated": "2026-12-17T20:49:32.757Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -19090,6 +19090,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1796427746154,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 270000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
   },
   {
    "t": 1796427928325,
