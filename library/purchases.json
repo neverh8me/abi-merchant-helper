@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:07:46.896Z",
+ "updated": "2026-12-17T00:44:19.114Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27350,6 +27350,16 @@
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
    "q": "gold"
+  },
+  {
+   "t": 1797467266489,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   }
  ]
 }
