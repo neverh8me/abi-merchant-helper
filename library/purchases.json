@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:21:44.720Z",
+ "updated": "2026-12-17T18:48:31.689Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27690,6 +27690,16 @@
    "itemId": 408080030,
    "item": "Gold Cup",
    "q": "gold"
+  },
+  {
+   "t": 1797438279952,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1797439136052,
