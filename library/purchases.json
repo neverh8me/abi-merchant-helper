@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:45:29.797Z",
+ "updated": "2026-12-17T13:48:19.197Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27590,6 +27590,16 @@
    "itemId": 408080030,
    "item": "Gold Cup",
    "q": "gold"
+  },
+  {
+   "t": 1797439136052,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
   },
   {
    "t": 1797439500885,
