@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:34:53.341Z",
+ "updated": "2026-12-17T17:46:26.898Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27770,6 +27770,26 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1797451960469,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797451971865,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
   },
   {
    "t": 1797452675650,
