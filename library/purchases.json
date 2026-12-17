@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:34:40.180Z",
+ "updated": "2026-12-17T03:22:44.455Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27137,6 +27137,16 @@
    "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1797409708231,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
