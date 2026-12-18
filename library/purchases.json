@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:22:05.166Z",
+ "updated": "2026-12-18T19:39:26.188Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28609,6 +28609,26 @@
    "price": 250000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797536155400,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1797536170905,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
    "q": "gold"
   },
   {
