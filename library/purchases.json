@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:01:15.342Z",
+ "updated": "2026-12-18T16:08:48.640Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26229,6 +26229,16 @@
    "price": 40000,
    "itemId": 498010003,
    "item": "Magnesium Flint",
+   "q": "gold"
+  },
+  {
+   "t": 1797234799771,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498120003,
+   "item": "T-147 Individual Communication Device",
    "q": "gold"
   },
   {
