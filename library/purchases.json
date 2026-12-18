@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:13:39.826Z",
+ "updated": "2026-12-18T22:55:27.883Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29160,6 +29160,46 @@
    "itemId": 408080003,
    "item": "Vase",
    "q": "red"
+  },
+  {
+   "t": 1797628087778,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1797628099043,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120009,
+   "item": "Portable Transceiver",
+   "q": "purple"
+  },
+  {
+   "t": 1797628115570,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797628123650,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080050,
+   "item": "Jade Bracelet",
+   "q": "gold"
   }
  ]
 }
