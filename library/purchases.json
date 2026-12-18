@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:42:44.283Z",
+ "updated": "2026-12-18T12:03:01.871Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27889,6 +27889,16 @@
    "price": 270000,
    "itemId": 408040004,
    "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1797449246322,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140001,
+   "item": "Game Console",
    "q": "gold"
   },
   {
