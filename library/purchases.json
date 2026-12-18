@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:14:22.183Z",
+ "updated": "2026-12-18T03:38:26.878Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28159,6 +28159,16 @@
    "price": 70000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797481760113,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
    "q": "gold"
   },
   {
