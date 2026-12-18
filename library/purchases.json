@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:55:47.192Z",
+ "updated": "2026-12-18T15:27:00.280Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28769,6 +28769,36 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1797553296224,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060003,
+   "item": "Quantum 2000 Toy Robot",
+   "q": "red"
+  },
+  {
+   "t": 1797554283160,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060003,
+   "item": "Quantum 2000 Toy Robot",
+   "q": "red"
+  },
+  {
+   "t": 1797554283162,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
