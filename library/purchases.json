@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:05:51.347Z",
+ "updated": "2026-12-18T06:12:48.384Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28649,6 +28649,16 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1797560358155,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
    "q": "gold"
   }
  ]
