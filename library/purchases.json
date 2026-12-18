@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53:07.022Z",
+ "updated": "2026-12-18T13:22:07.577Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28659,6 +28659,16 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1797551265799,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 32000,
+   "itemId": 498070013,
+   "item": "Mutated Tissue Mass",
    "q": "gold"
   },
   {
