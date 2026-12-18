@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:50:40.573Z",
+ "updated": "2026-12-18T19:52:55.552Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23339,6 +23339,16 @@
    "price": 70000,
    "itemId": 408140001,
    "item": "Game Console",
+   "q": "gold"
+  },
+  {
+   "t": 1796912932947,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70600,
+   "itemId": 408120010,
+   "item": "Military Radio",
    "q": "gold"
   },
   {
