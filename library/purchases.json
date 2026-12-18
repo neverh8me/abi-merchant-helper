@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:12:07.696Z",
+ "updated": "2026-12-18T19:03:26.092Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29020,6 +29020,36 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1797614192353,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797614197043,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1797614256136,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   }
  ]
 }
