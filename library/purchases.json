@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:15:50.145Z",
+ "updated": "2026-12-18T17:17:36.790Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28969,6 +28969,16 @@
    "price": 470000,
    "itemId": 408080008,
    "item": "Gold Lion Statue",
+   "q": "red"
+  },
+  {
+   "t": 1797609623249,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
   }
  ]
