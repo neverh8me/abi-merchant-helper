@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:40:26.295Z",
+ "updated": "2026-12-18T07:17:09.019Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28669,6 +28669,16 @@
    "price": 216000,
    "itemId": 498070011,
    "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1797560340453,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
