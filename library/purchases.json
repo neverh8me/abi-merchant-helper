@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:23:31.253Z",
+ "updated": "2026-12-18T13:55:47.192Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20232,6 +20232,46 @@
    "q": "red"
   },
   {
+   "t": 1796573693586,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350080,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796573707987,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 260090,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1796573741106,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250080,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1796573770542,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 260000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
    "t": 1796575439907,
    "soundId": null,
    "size": "",
@@ -20310,6 +20350,36 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1796578440292,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270080,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1796578457016,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 570000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1796578465457,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1796579580013,
