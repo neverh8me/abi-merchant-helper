@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:57:46.546Z",
+ "updated": "2026-12-19T21:21:35.839Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29710,6 +29710,26 @@
    "itemId": 408080041,
    "item": "Gold Snake",
    "q": "red"
+  },
+  {
+   "t": 1797624310124,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797624334783,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
   },
   {
    "t": 1797625136892,
