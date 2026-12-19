@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:21:35.839Z",
+ "updated": "2026-12-19T21:25:01.315Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30080,6 +30080,26 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1797715293653,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1797715390310,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   }
  ]
 }
