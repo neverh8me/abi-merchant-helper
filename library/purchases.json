@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:52:37.749Z",
+ "updated": "2026-12-19T07:28:37.432Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -28980,6 +28980,36 @@
    "itemId": 408080028,
    "item": "Gold Cube",
    "q": "gold"
+  },
+  {
+   "t": 1797561961444,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1797562142694,
+   "soundId": null,
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120020,
+   "item": "Laser Pointer Module",
+   "q": "gold"
+  },
+  {
+   "t": 1797562640283,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1797563073821,
