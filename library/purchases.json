@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:20:55.152Z",
+ "updated": "2026-12-19T04:32:56.671Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29050,6 +29050,16 @@
    "itemId": 408040004,
    "item": "Car Battery",
    "q": "gold"
+  },
+  {
+   "t": 1797577163787,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 30000,
+   "itemId": 408120011,
+   "item": "Receiver",
+   "q": "blue"
   },
   {
    "t": 1797578410963,
