@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:57:37.293Z",
+ "updated": "2026-12-19T01:15:37.775Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29290,6 +29290,36 @@
    "itemId": 498080006,
    "item": "Ancient Golden Mask Replica",
    "q": "red"
+  },
+  {
+   "t": 1797641898606,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797642251540,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1797642251541,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
   }
  ]
 }
