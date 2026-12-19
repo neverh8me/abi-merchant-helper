@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:36:40.762Z",
+ "updated": "2026-12-19T18:47:36.356Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29990,6 +29990,16 @@
    "itemId": 408030009,
    "item": "PSU",
    "q": "purple"
+  },
+  {
+   "t": 1797701323013,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
   }
  ]
 }
