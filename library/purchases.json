@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:35:31.604Z",
+ "updated": "2026-12-19T10:58:21.290Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29489,6 +29489,26 @@
    "price": 250000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797622894018,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1797625136892,
+   "soundId": "lib:electronicdevice",
+   "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
