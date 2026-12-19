@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:34:49.451Z",
+ "updated": "2026-12-19T22:39:01.532Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30022,6 +30022,16 @@
    "q": "gold"
   },
   {
+   "t": 1797682558981,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
    "t": 1797683954826,
    "soundId": null,
    "size": "",
@@ -30109,6 +30119,46 @@
    "price": 470000,
    "itemId": 408080049,
    "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1797707740530,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1797707743729,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797707886863,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080029,
+   "item": "Gem Necklace",
+   "q": "red"
+  },
+  {
+   "t": 1797707886865,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
    "q": "gold"
   },
   {
