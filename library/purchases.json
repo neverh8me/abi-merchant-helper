@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:38:00.432Z",
+ "updated": "2026-12-19T02:20:55.152Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29159,6 +29159,36 @@
    "price": 200000,
    "itemId": 498100006,
    "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1797617201454,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1797617235894,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797617268859,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
    "q": "purple"
   },
   {
