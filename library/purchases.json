@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:16:57.032Z",
+ "updated": "2026-12-20T07:35:46.385Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -26582,6 +26582,16 @@
    "q": "gold"
   },
   {
+   "t": 1797266651489,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 315000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1797266661244,
    "soundId": "lib:small_metal_crisp",
    "size": "2x2",
@@ -27012,6 +27022,26 @@
    "q": "purple"
   },
   {
+   "t": 1797322127353,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1797325063949,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
    "t": 1797325086562,
    "soundId": null,
    "size": "",
@@ -27162,6 +27192,16 @@
    "q": "gold"
   },
   {
+   "t": 1797333218132,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
    "t": 1797333856820,
    "soundId": null,
    "size": "",
@@ -27190,6 +27230,26 @@
    "itemId": 408050006,
    "item": "Toolkit",
    "q": "purple"
+  },
+  {
+   "t": 1797335637692,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 216000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
+  },
+  {
+   "t": 1797335655149,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1797340521059,
@@ -28510,6 +28570,16 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1797515511547,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
   },
   {
    "t": 1797518185344,
