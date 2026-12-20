@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:04:04.139Z",
+ "updated": "2026-12-20T05:57:33.829Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30299,6 +30299,16 @@
    "price": 40000,
    "itemId": 408080013,
    "item": "Gold Bracelet",
+   "q": "gold"
+  },
+  {
+   "t": 1797746228282,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
    "q": "gold"
   }
  ]
