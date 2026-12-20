@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:33:20.294Z",
+ "updated": "2026-12-20T05:03:45.910Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29970,6 +29970,16 @@
    "itemId": 408080014,
    "item": "Porcelain",
    "q": "gold"
+  },
+  {
+   "t": 1797663729278,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 50000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1797665813515,
