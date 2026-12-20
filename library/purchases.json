@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:42:18.518Z",
+ "updated": "2026-12-20T06:48:28.224Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30253,6 +30253,26 @@
   },
   {
    "t": 1797715390310,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
+  },
+  {
+   "t": 1797715539070,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
+   "q": "red"
+  },
+  {
+   "t": 1797715542259,
    "soundId": null,
    "size": "",
    "label": "Uncommon Mystery Cargo",
