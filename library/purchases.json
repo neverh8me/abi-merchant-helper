@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:49:01.701Z",
+ "updated": "2026-12-20T15:11:52.622Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30749,6 +30749,26 @@
    "price": 470000,
    "itemId": 408080030,
    "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
+   "t": 1797773894206,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498060003,
+   "item": "Quantum 2000 Toy Robot",
+   "q": "red"
+  },
+  {
+   "t": 1797773903442,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
    "q": "gold"
   }
  ]
