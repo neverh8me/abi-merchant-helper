@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:40:45.929Z",
+ "updated": "2026-12-20T12:05:19.680Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30282,6 +30282,16 @@
    "q": "gold"
   },
   {
+   "t": 1797695961809,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
+   "q": "gold"
+  },
+  {
    "t": 1797697015203,
    "soundId": null,
    "size": "",
@@ -30300,6 +30310,16 @@
    "itemId": 498080016,
    "item": "Amber Heart of Heaven",
    "q": "red"
+  },
+  {
+   "t": 1797698868224,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
+   "q": "gold"
   },
   {
    "t": 1797699134491,
