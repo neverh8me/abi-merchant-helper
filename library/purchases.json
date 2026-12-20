@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:01:58.127Z",
+ "updated": "2026-12-20T13:08:18.051Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30680,6 +30680,16 @@
    "itemId": 408080029,
    "item": "Gem Necklace",
    "q": "red"
+  },
+  {
+   "t": 1797759268913,
+   "soundId": "lib:big_blunt",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050039,
+   "item": "Blowtorch",
+   "q": "gold"
   },
   {
    "t": 1797764942942,
