@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:17:35.535Z",
+ "updated": "2026-12-20T09:37:19.959Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -30269,6 +30269,16 @@
    "price": 550000,
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1797704360604,
+   "soundId": "lib:small_metal_blunt",
+   "size": "1x2",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
    "q": "gold"
   },
   {
