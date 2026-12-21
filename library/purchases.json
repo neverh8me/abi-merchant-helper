@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:28:04.946Z",
+ "updated": "2026-12-21T00:35:06.606Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31070,6 +31070,16 @@
    "itemId": 408080029,
    "item": "Gem Necklace",
    "q": "red"
+  },
+  {
+   "t": 1797799688219,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
   },
   {
    "t": 1797801342082,
