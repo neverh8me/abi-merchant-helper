@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:17:00.490Z",
+ "updated": "2026-12-21T16:23:42.456Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -24542,6 +24542,26 @@
    "q": "red"
   },
   {
+   "t": 1797032757064,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1797032764149,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
    "t": 1797034573347,
    "soundId": "lib:electronicdevice",
    "size": "1x2",
@@ -24569,6 +24589,16 @@
    "price": 250000,
    "itemId": 498080010,
    "item": "Heavenly Sphere",
+   "q": "red"
+  },
+  {
+   "t": 1797043365761,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498100003,
+   "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
   },
   {
