@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:45:15.235Z",
+ "updated": "2026-12-21T14:25:42.018Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31560,6 +31560,16 @@
    "itemId": 498060003,
    "item": "Quantum 2000 Toy Robot",
    "q": "red"
+  },
+  {
+   "t": 1797850604622,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
   },
   {
    "t": 1797853373828,
