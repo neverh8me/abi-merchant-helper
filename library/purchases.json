@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:27:05.396Z",
+ "updated": "2026-12-21T09:53:30.213Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -27339,6 +27339,26 @@
    "price": 216000,
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1797336530556,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 278000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
+  },
+  {
+   "t": 1797336531680,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
    "q": "red"
   },
   {
