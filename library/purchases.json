@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:12:10.364Z",
+ "updated": "2026-12-21T19:15:42.810Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31049,6 +31049,36 @@
    "price": 63000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1797726828480,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 315000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1797726858972,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797726877078,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 423000,
+   "itemId": 408040004,
+   "item": "Car Battery",
    "q": "gold"
   },
   {
