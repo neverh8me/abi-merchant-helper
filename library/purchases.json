@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:25:57.989Z",
+ "updated": "2026-12-22T18:52:05.307Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31770,6 +31770,36 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1797797246309,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1797797281801,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080050,
+   "item": "Jade Bracelet",
+   "q": "gold"
+  },
+  {
+   "t": 1797797313899,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1797798337200,
