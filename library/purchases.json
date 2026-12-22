@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:27:54.143Z",
+ "updated": "2026-12-22T13:43:25.684Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -32349,6 +32349,16 @@
    "price": 250000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1797911083876,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
