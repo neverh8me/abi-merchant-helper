@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:43:25.684Z",
+ "updated": "2026-12-22T13:46:38.384Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -32369,6 +32369,36 @@
    "price": 250000,
    "itemId": 408080030,
    "item": "Gold Cup",
+   "q": "gold"
+  },
+  {
+   "t": 1797933743724,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498100001,
+   "item": "Aerospace Navigator",
+   "q": "red"
+  },
+  {
+   "t": 1797933753148,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797933762912,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
    "q": "gold"
   }
  ]
