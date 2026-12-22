@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:46:38.384Z",
+ "updated": "2026-12-22T14:29:20.951Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -20402,6 +20402,16 @@
    "q": "red"
   },
   {
+   "t": 1796578543450,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
    "t": 1796579580013,
    "soundId": null,
    "size": "",
@@ -20419,6 +20429,26 @@
    "price": 250000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796580462132,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1796580462134,
+   "soundId": null,
+   "size": "",
+   "label": "Medical Supplies",
+   "price": 6000,
+   "itemId": 408070013,
+   "item": "Insulin Pump",
    "q": "gold"
   },
   {
@@ -21002,6 +21032,16 @@
    "q": "gold"
   },
   {
+   "t": 1796656275651,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1796658951679,
    "soundId": null,
    "size": "",
@@ -21309,6 +21349,16 @@
    "price": 200000,
    "itemId": 498100006,
    "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1796672975860,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
    "q": "purple"
   },
   {
@@ -21712,6 +21762,16 @@
    "q": "gold"
   },
   {
+   "t": 1796733389258,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
    "t": 1796733760395,
    "soundId": null,
    "size": "",
@@ -21999,6 +22059,56 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796753514211,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1796753582381,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1796753590499,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030025,
+   "item": "UPS Unit",
+   "q": "gold"
+  },
+  {
+   "t": 1796753699948,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1796753708180,
+   "soundId": null,
+   "size": "",
+   "label": "Computer Parts",
+   "price": 30000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
    "q": "gold"
   },
   {
@@ -27519,6 +27629,36 @@
    "price": 250000,
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1797345713176,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
+  },
+  {
+   "t": 1797345729312,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1797345738284,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
