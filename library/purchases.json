@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:30:44.376Z",
+ "updated": "2026-12-22T11:22:38.502Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31920,6 +31920,16 @@
    "itemId": 408080014,
    "item": "Porcelain",
    "q": "gold"
+  },
+  {
+   "t": 1797844059710,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080025,
+   "item": "Double-Neck Lute",
+   "q": "red"
   },
   {
    "t": 1797845312054,
