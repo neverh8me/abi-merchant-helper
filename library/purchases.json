@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:52:50.130Z",
+ "updated": "2026-12-22T21:15:45.133Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -32729,6 +32729,26 @@
    "price": 250000,
    "itemId": 408090019,
    "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1797969595344,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
+   "t": 1797969633645,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080016,
+   "item": "Stamp Album",
    "q": "gold"
   }
  ]
