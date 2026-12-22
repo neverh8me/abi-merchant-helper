@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:05:23.692Z",
+ "updated": "2026-12-22T07:19:27.404Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -23982,6 +23982,16 @@
    "q": "gold"
   },
   {
+   "t": 1796953162813,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
+  },
+  {
    "t": 1796957922024,
    "soundId": null,
    "size": "",
@@ -24142,6 +24152,16 @@
    "q": "gold"
   },
   {
+   "t": 1796985529925,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
    "t": 1796985805450,
    "soundId": null,
    "size": "",
@@ -24149,6 +24169,16 @@
    "price": 250000,
    "itemId": 408120017,
    "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1796988381695,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
@@ -26562,6 +26592,16 @@
    "q": "gold"
   },
   {
+   "t": 1797258388626,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40500,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
+   "q": "gold"
+  },
+  {
    "t": 1797259184653,
    "soundId": null,
    "size": "",
@@ -28709,6 +28749,16 @@
    "price": 255000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1797506023542,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
    "q": "gold"
   },
   {
