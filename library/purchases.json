@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:15:45.133Z",
+ "updated": "2026-12-22T22:48:46.849Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31350,6 +31350,26 @@
    "itemId": 408040004,
    "item": "Car Battery",
    "q": "gold"
+  },
+  {
+   "t": 1797730825243,
+   "soundId": null,
+   "size": "",
+   "label": "Flammables",
+   "price": 20000,
+   "itemId": 408010015,
+   "item": "Nitrocellulose",
+   "q": "purple"
+  },
+  {
+   "t": 1797730826741,
+   "soundId": null,
+   "size": "",
+   "label": "Energy Items",
+   "price": 27000,
+   "itemId": 408040006,
+   "item": "Solar Panel",
+   "q": "purple"
   },
   {
    "t": 1797736672543,
