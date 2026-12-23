@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:49:55.646Z",
+ "updated": "2026-12-23T03:59:48.858Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -29089,6 +29089,46 @@
    "price": 250000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797529643255,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
+  },
+  {
+   "t": 1797529651592,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1797529672742,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
+  },
+  {
+   "t": 1797529690431,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
