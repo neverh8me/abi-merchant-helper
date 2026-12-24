@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:08:12.292Z",
+ "updated": "2026-12-24T19:24:08.290Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33910,6 +33910,16 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1798069273787,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1798082212180,
