@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:24:20.096Z",
+ "updated": "2026-12-24T21:47:19.060Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33899,6 +33899,16 @@
    "price": 216000,
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1798063084393,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498020001,
+   "item": "Arched Corrugated Steel Plate",
    "q": "gold"
   },
   {
