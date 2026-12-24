@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:07:58.917Z",
+ "updated": "2026-12-24T03:16:06.604Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33540,6 +33540,16 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1798063288439,
+   "soundId": null,
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   },
   {
    "t": 1798065153733,
