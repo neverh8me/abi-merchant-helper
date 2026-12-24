@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:45:01.821Z",
+ "updated": "2026-12-24T13:18:24.953Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33839,6 +33839,16 @@
    "price": 100000,
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1798097297296,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
