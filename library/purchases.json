@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:24:08.290Z",
+ "updated": "2026-12-24T20:24:20.096Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31550,6 +31550,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1797756959684,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408080008,
+   "item": "Gold Lion Statue",
+   "q": "red"
   },
   {
    "t": 1797757623289,
