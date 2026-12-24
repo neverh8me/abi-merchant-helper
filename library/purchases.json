@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:58:51.404Z",
+ "updated": "2026-12-24T10:10:16.399Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33622,6 +33622,36 @@
    "q": "gold"
   },
   {
+   "t": 1798048644593,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798048688060,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
+  },
+  {
+   "t": 1798048693862,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
    "t": 1798049976174,
    "soundId": null,
    "size": "",
@@ -33642,6 +33672,26 @@
    "q": "red"
   },
   {
+   "t": 1798051570254,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 360000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798051570261,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
    "t": 1798054838072,
    "soundId": null,
    "size": "",
@@ -33650,6 +33700,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1798057314919,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
+   "q": "purple"
   },
   {
    "t": 1798062162849,
