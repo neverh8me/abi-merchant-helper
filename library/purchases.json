@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:18:36.177Z",
+ "updated": "2026-12-24T17:35:52.242Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33562,6 +33562,26 @@
    "q": "gold"
   },
   {
+   "t": 1798027783734,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798027804453,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
    "t": 1798028200592,
    "soundId": null,
    "size": "",
@@ -33570,6 +33590,46 @@
    "itemId": 408140024,
    "item": "Laptop Computer",
    "q": "gold"
+  },
+  {
+   "t": 1798030888714,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1798030888715,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1798030888715,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798030919264,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070002,
+   "item": "EEG",
+   "q": "red"
   },
   {
    "t": 1798031279702,
