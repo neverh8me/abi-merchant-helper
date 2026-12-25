@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:17:18.651Z",
+ "updated": "2026-12-25T05:01:48.380Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -32839,6 +32839,16 @@
    "price": 250000,
    "itemId": 498100002,
    "item": "K7-L Cipher Machine",
+   "q": "gold"
+  },
+  {
+   "t": 1797885898438,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
