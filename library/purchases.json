@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:01:48.380Z",
+ "updated": "2026-12-25T05:02:19.997Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34000,6 +34000,36 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1798084719293,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
+  },
+  {
+   "t": 1798084732849,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080029,
+   "item": "Gem Necklace",
+   "q": "red"
+  },
+  {
+   "t": 1798088623283,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1798097297296,
