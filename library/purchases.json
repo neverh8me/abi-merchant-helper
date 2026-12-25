@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:41:53.540Z",
+ "updated": "2026-12-25T02:17:18.651Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34029,6 +34029,26 @@
    "price": 350080,
    "itemId": 408080014,
    "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1798118754926,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798122610723,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
