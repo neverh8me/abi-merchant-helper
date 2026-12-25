@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:05:22.624Z",
+ "updated": "2026-12-25T20:46:46.161Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34960,6 +34960,16 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1798216819560,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   },
   {
    "t": 1798218866337,
