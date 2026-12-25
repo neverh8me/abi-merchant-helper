@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:44:59.781Z",
+ "updated": "2026-12-25T08:12:30.977Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33892,6 +33892,26 @@
    "q": "gold"
   },
   {
+   "t": 1798051895074,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1798051897180,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
    "t": 1798054838072,
    "soundId": null,
    "size": "",
@@ -33910,6 +33930,36 @@
    "itemId": 408100002,
    "item": "Air Tightness Tester",
    "q": "purple"
+  },
+  {
+   "t": 1798058457938,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408030026,
+   "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1798058457938,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1798058559529,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
   },
   {
    "t": 1798061449453,
