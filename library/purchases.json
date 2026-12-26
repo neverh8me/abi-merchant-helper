@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:57:14.946Z",
+ "updated": "2026-12-26T14:14:36.819Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34872,6 +34872,26 @@
    "q": "red"
   },
   {
+   "t": 1798153476518,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080001,
+   "item": "Gold Cheetah Statue",
+   "q": "gold"
+  },
+  {
+   "t": 1798153476519,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408090004,
+   "item": "Folder",
+   "q": "gold"
+  },
+  {
    "t": 1798153498671,
    "soundId": null,
    "size": "",
@@ -34880,6 +34900,26 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1798153606375,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 30000,
+   "itemId": 408020015,
+   "item": "Impact-resistant Hard Rubber",
+   "q": "purple"
+  },
+  {
+   "t": 1798153652944,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 15000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
   },
   {
    "t": 1798155254503,
