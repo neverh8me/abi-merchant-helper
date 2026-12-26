@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:51:31.138Z",
+ "updated": "2026-12-26T01:06:29.730Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34839,6 +34839,16 @@
    "price": 225000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1798162970297,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
