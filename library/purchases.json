@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:59:51.936Z",
+ "updated": "2026-12-26T02:12:46.099Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34919,6 +34919,16 @@
    "price": 250000,
    "itemId": 408030026,
    "item": "Studio Monitor",
+   "q": "gold"
+  },
+  {
+   "t": 1798182817135,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
