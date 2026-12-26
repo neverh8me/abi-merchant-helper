@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:44:18.400Z",
+ "updated": "2026-12-26T13:57:14.946Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -33372,6 +33372,16 @@
    "q": "gold"
   },
   {
+   "t": 1797965610950,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
+  },
+  {
    "t": 1797965698707,
    "soundId": null,
    "size": "",
@@ -34689,6 +34699,16 @@
    "price": 200000,
    "itemId": 408070016,
    "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1798142059711,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 390600,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
    "q": "gold"
   },
   {
