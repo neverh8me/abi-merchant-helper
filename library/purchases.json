@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:35:11.591Z",
+ "updated": "2026-12-26T16:29:19.421Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -35800,6 +35800,46 @@
    "itemId": 408010009,
    "item": "Fuel Tank",
    "q": "gold"
+  },
+  {
+   "t": 1798300848523,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100002,
+   "item": "Air Tightness Tester",
+   "q": "purple"
+  },
+  {
+   "t": 1798300870460,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1798300878784,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498140005,
+   "item": "MRID Clamshell Laptop",
+   "q": "red"
+  },
+  {
+   "t": 1798300884090,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
   }
  ]
 }
