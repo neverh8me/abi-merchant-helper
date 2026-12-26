@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:04:27.403Z",
+ "updated": "2026-12-26T18:41:56.314Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -35889,6 +35889,16 @@
    "price": 70000,
    "itemId": 408050039,
    "item": "Blowtorch",
+   "q": "gold"
+  },
+  {
+   "t": 1798308067939,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   }
  ]
