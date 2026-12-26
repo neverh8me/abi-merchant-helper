@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:02:35.032Z",
+ "updated": "2026-12-26T15:14:51.719Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -35760,6 +35760,26 @@
    "itemId": 498100003,
    "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
+  },
+  {
+   "t": 1798293012347,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1798293020773,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
+   "q": "gold"
   }
  ]
 }
