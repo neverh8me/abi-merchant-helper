@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:59:45.054Z",
+ "updated": "2026-12-26T19:20:40.669Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -35730,6 +35730,26 @@
    "itemId": 408100007,
    "item": "Oscilloscope",
    "q": "purple"
+  },
+  {
+   "t": 1798267801719,
+   "soundId": "lib:small_metal_blunt",
+   "size": "1x2",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1798267820774,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080029,
+   "item": "Gem Necklace",
+   "q": "red"
   },
   {
    "t": 1798269522218,
