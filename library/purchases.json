@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:48:58.320Z",
+ "updated": "2026-12-26T11:19:09.920Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34982,6 +34982,26 @@
    "q": "red"
   },
   {
+   "t": 1798191513809,
+   "soundId": "lib:acc_statue",
+   "size": "2x3",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080008,
+   "item": "Gold Lion Statue",
+   "q": "red"
+  },
+  {
+   "t": 1798191607971,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080008,
+   "item": "Gold Lion Statue",
+   "q": "red"
+  },
+  {
    "t": 1798191700220,
    "soundId": null,
    "size": "",
@@ -35040,6 +35060,16 @@
    "itemId": 408080014,
    "item": "Porcelain",
    "q": "gold"
+  },
+  {
+   "t": 1798199829280,
+   "soundId": "lib:small_metal_blunt",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
   },
   {
    "t": 1798200282803,
@@ -35222,6 +35252,16 @@
    "q": "red"
   },
   {
+   "t": 1798216432987,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080008,
+   "item": "Gold Lion Statue",
+   "q": "red"
+  },
+  {
    "t": 1798216819560,
    "soundId": null,
    "size": "",
@@ -35270,6 +35310,16 @@
    "itemId": 498100006,
    "item": "Handheld Calculator",
    "q": "purple"
+  },
+  {
+   "t": 1798221040760,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   },
   {
    "t": 1798221043204,
