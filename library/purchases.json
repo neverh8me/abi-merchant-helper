@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:14:36.819Z",
+ "updated": "2026-12-26T14:40:33.619Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -32290,6 +32290,26 @@
    "itemId": 408060043,
    "item": "Film Stock",
    "q": "gold"
+  },
+  {
+   "t": 1797814864454,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1797814878487,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498140001,
+   "item": "Prototype Calculation Module",
+   "q": "red"
   },
   {
    "t": 1797816654301,
