@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:35:41.874Z",
+ "updated": "2026-12-26T10:27:23.145Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34700,6 +34700,26 @@
    "itemId": 498100006,
    "item": "Handheld Calculator",
    "q": "purple"
+  },
+  {
+   "t": 1798148743082,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798148743083,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
   },
   {
    "t": 1798148919412,
