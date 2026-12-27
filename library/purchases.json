@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:47:16.281Z",
+ "updated": "2026-12-27T13:53:15.657Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36110,6 +36110,16 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1798291283700,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
   },
   {
    "t": 1798292166744,
