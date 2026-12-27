@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:47:45.644Z",
+ "updated": "2026-12-27T17:48:29.634Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36890,6 +36890,86 @@
    "itemId": 498100003,
    "item": "Three-Axis Gyro Controller Prototype",
    "q": "red"
+  },
+  {
+   "t": 1798391180019,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1798391201312,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
+   "t": 1798391214137,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798391294202,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408140001,
+   "item": "Game Console",
+   "q": "gold"
+  },
+  {
+   "t": 1798391348411,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408060030,
+   "item": "Game Cartridge",
+   "q": "purple"
+  },
+  {
+   "t": 1798391362841,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798391557554,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050026,
+   "item": "Hydraulic Wrench",
+   "q": "gold"
+  },
+  {
+   "t": 1798391557556,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
   }
  ]
 }
