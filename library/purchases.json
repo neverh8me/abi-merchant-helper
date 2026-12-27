@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:29:58.122Z",
+ "updated": "2026-12-27T20:30:37.962Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34752,6 +34752,26 @@
    "q": "gold"
   },
   {
+   "t": 1798127132754,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1798127137936,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
    "t": 1798128070483,
    "soundId": null,
    "size": "",
@@ -34879,6 +34899,36 @@
    "price": 250000,
    "itemId": 498070009,
    "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1798134954462,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1798134954462,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080005,
+   "item": "Real Matrix",
+   "q": "red"
+  },
+  {
+   "t": 1798134954463,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
    "q": "gold"
   },
   {
