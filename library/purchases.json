@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:29:47.922Z",
+ "updated": "2026-12-27T15:48:32.647Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36222,6 +36222,16 @@
    "q": "blue"
   },
   {
+   "t": 1798297520706,
+   "soundId": null,
+   "size": "",
+   "label": "Tools",
+   "price": 15000,
+   "itemId": 408050031,
+   "item": "Oil Bottle",
+   "q": "purple"
+  },
+  {
    "t": 1798298799493,
    "soundId": "lib:small_metal_crisp",
    "size": "2x3",
@@ -36302,6 +36312,16 @@
    "q": "red"
   },
   {
+   "t": 1798303286015,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408080003,
+   "item": "Vase",
+   "q": "red"
+  },
+  {
    "t": 1798303348449,
    "soundId": null,
    "size": "",
@@ -36352,6 +36372,26 @@
    "q": "gold"
   },
   {
+   "t": 1798308156751,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798308191837,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
    "t": 1798308679527,
    "soundId": null,
    "size": "",
@@ -36359,6 +36399,36 @@
    "price": 216000,
    "itemId": 408080038,
    "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1798310385270,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1798310385274,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798310447712,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 216000,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
    "q": "purple"
   },
   {
@@ -36422,6 +36492,16 @@
    "q": "gold"
   },
   {
+   "t": 1798317935982,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
    "t": 1798318135638,
    "soundId": null,
    "size": "",
@@ -36442,6 +36522,36 @@
    "q": "gold"
   },
   {
+   "t": 1798325320730,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798326491519,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798326553285,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
    "t": 1798327693217,
    "soundId": null,
    "size": "",
@@ -36450,6 +36560,36 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1798328829716,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 216000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
+  },
+  {
+   "t": 1798328851926,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408140021,
+   "item": "Data Cable",
+   "q": "purple"
+  },
+  {
+   "t": 1798332006737,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 216000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
   },
   {
    "t": 1798333482899,
@@ -36470,6 +36610,26 @@
    "itemId": 408040004,
    "item": "Car Battery",
    "q": "gold"
+  },
+  {
+   "t": 1798333889269,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498140005,
+   "item": "MRID Clamshell Laptop",
+   "q": "red"
+  },
+  {
+   "t": 1798337178541,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498140005,
+   "item": "MRID Clamshell Laptop",
+   "q": "red"
   },
   {
    "t": 1798359638990,
