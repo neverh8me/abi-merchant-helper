@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:04:31.421Z",
+ "updated": "2026-12-27T17:08:52.017Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -35612,6 +35612,26 @@
    "q": "red"
   },
   {
+   "t": 1798213009186,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 243000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798213009187,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 423000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1798213484082,
    "soundId": "lib:med_metal_crisp",
    "size": "2x3",
@@ -35930,6 +35950,26 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1798243498557,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1798243507394,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
   },
   {
    "t": 1798250448155,
