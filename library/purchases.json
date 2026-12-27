@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:48:31.842Z",
+ "updated": "2026-12-27T11:42:49.483Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36132,6 +36132,36 @@
    "q": "gold"
   },
   {
+   "t": 1798295736812,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 250000,
+   "itemId": 498100004,
+   "item": "Handheld Receiver",
+   "q": "purple"
+  },
+  {
+   "t": 1798295737926,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408060052,
+   "item": "Deluxe Tea Set",
+   "q": "gold"
+  },
+  {
+   "t": 1798295901152,
+   "soundId": null,
+   "size": "",
+   "label": "Building Materials",
+   "price": 24000,
+   "itemId": 408020022,
+   "item": "Acoustic Panel",
+   "q": "blue"
+  },
+  {
    "t": 1798299369840,
    "soundId": "lib:small_metal_blunt",
    "size": "1x2",
@@ -36140,6 +36170,26 @@
    "itemId": 408080049,
    "item": "Raw Diamond Ore",
    "q": "gold"
+  },
+  {
+   "t": 1798300023094,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070010,
+   "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798300184134,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408060044,
+   "item": "Handheld Fill Light",
+   "q": "purple"
   },
   {
    "t": 1798300848523,
