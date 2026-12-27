@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:28:58.272Z",
+ "updated": "2026-12-27T14:29:47.922Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36469,6 +36469,16 @@
    "price": 100000,
    "itemId": 408040004,
    "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1798359638990,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210080,
+   "itemId": 408080028,
+   "item": "Gold Cube",
    "q": "gold"
   },
   {
