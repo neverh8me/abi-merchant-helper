@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:14:23.479Z",
+ "updated": "2026-12-27T21:40:23.477Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37299,6 +37299,16 @@
    "price": 56000,
    "itemId": 408080001,
    "item": "Gold Cheetah Statue",
+   "q": "gold"
+  },
+  {
+   "t": 1798397753698,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
    "q": "gold"
   },
   {
