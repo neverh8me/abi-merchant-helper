@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:37:37.091Z",
+ "updated": "2026-12-28T07:59:01.039Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36902,6 +36902,46 @@
    "q": "gold"
   },
   {
+   "t": 1798356118177,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798356234679,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798356501017,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
+   "t": 1798356592373,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408050019,
+   "item": "Blower",
+   "q": "purple"
+  },
+  {
    "t": 1798359638990,
    "soundId": null,
    "size": "",
@@ -36939,6 +36979,16 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798362335470,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
    "q": "gold"
   },
   {
