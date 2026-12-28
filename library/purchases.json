@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:40:11.539Z",
+ "updated": "2026-12-28T23:46:04.822Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36809,6 +36809,16 @@
    "price": 270000,
    "itemId": 408050033,
    "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798317278931,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 12000,
+   "itemId": 498090001,
+   "item": "Voss' Journal",
    "q": "gold"
   },
   {
