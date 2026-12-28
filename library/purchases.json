@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:04:58.015Z",
+ "updated": "2026-12-28T17:09:24.206Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37940,6 +37940,16 @@
    "itemId": 408020019,
    "item": "Titanium Alloy Plate",
    "q": "gold"
+  },
+  {
+   "t": 1798454530765,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408120002,
+   "item": "Cannon Shell",
+   "q": "purple"
   },
   {
    "t": 1798465602628,
