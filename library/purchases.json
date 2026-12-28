@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:37:32.696Z",
+ "updated": "2026-12-28T22:59:09.237Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38210,6 +38210,36 @@
    "itemId": 408120009,
    "item": "Portable Transceiver",
    "q": "purple"
+  },
+  {
+   "t": 1798476794187,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798476875099,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408140019,
+   "item": "Gold Phone",
+   "q": "gold"
+  },
+  {
+   "t": 1798476875100,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 408080013,
+   "item": "Gold Bracelet",
+   "q": "gold"
   },
   {
    "t": 1798477530479,
