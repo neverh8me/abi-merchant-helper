@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:09:26.268Z",
+ "updated": "2026-12-28T09:44:11.240Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37392,6 +37392,26 @@
    "q": "gold"
   },
   {
+   "t": 1798392116784,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140001,
+   "item": "Game Console",
+   "q": "gold"
+  },
+  {
+   "t": 1798392116787,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498100006,
+   "item": "Handheld Calculator",
+   "q": "purple"
+  },
+  {
    "t": 1798393754063,
    "soundId": null,
    "size": "",
@@ -37420,6 +37440,16 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1798394963441,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
   },
   {
    "t": 1798395935036,
@@ -37532,6 +37562,16 @@
    "q": "gold"
   },
   {
+   "t": 1798398320165,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1798399438227,
    "soundId": null,
    "size": "",
@@ -37540,6 +37580,26 @@
    "itemId": 408060052,
    "item": "Deluxe Tea Set",
    "q": "gold"
+  },
+  {
+   "t": 1798408372993,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408060039,
+   "item": "Watch",
+   "q": "purple"
+  },
+  {
+   "t": 1798408408830,
+   "soundId": "lib:electronicdevice",
+   "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1798426193953,
