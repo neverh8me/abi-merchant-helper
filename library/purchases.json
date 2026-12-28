@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:01:02.188Z",
+ "updated": "2026-12-28T13:06:02.762Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37202,7 +37202,47 @@
    "q": "gold"
   },
   {
+   "t": 1798382644865,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1798382696135,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408020022,
+   "item": "Acoustic Panel",
+   "q": "blue"
+  },
+  {
+   "t": 1798382702193,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1798383178984,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1798383181215,
    "soundId": null,
    "size": "",
    "label": "Mystery Cargo",
