@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:26:41.142Z",
+ "updated": "2026-12-28T20:31:45.806Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34400,6 +34400,26 @@
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
+  },
+  {
+   "t": 1798064562975,
+   "soundId": "lib:small_metal_blunt",
+   "size": "1x2",
+   "label": "Rare Mystery Cargo",
+   "price": 376000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798064585359,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408120010,
+   "item": "Military Radio",
+   "q": "gold"
   },
   {
    "t": 1798065153733,
