@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:29:34.528Z",
+ "updated": "2026-12-28T19:30:32.011Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37910,6 +37910,16 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1798412692391,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 408080049,
+   "item": "Raw Diamond Ore",
+   "q": "gold"
   },
   {
    "t": 1798426193953,
