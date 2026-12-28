@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:13:13.025Z",
+ "updated": "2026-12-28T21:37:32.696Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38229,6 +38229,16 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798477621328,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
    "q": "gold"
   },
   {
