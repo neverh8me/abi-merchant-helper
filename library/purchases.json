@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:48:50.734Z",
+ "updated": "2026-12-28T05:37:37.091Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36872,6 +36872,36 @@
    "q": "gold"
   },
   {
+   "t": 1798346320824,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798348718357,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798355368292,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
    "t": 1798359638990,
    "soundId": null,
    "size": "",
@@ -36879,6 +36909,16 @@
    "price": 210080,
    "itemId": 408080028,
    "item": "Gold Cube",
+   "q": "gold"
+  },
+  {
+   "t": 1798361429589,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 450000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
