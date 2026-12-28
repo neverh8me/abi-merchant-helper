@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:45:27.513Z",
+ "updated": "2026-12-28T16:11:24.533Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37782,6 +37782,56 @@
    "q": "gold"
   },
   {
+   "t": 1798403582869,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798407324064,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080016,
+   "item": "Stamp Album",
+   "q": "gold"
+  },
+  {
+   "t": 1798407354406,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798407405574,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798407416361,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
    "t": 1798408372993,
    "soundId": null,
    "size": "",
@@ -37795,6 +37845,26 @@
    "t": 1798408408830,
    "soundId": "lib:electronicdevice",
    "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798409724878,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1798409724879,
+   "soundId": null,
+   "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 250000,
    "itemId": 408120013,
