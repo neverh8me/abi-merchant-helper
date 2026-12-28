@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:40:15.814Z",
+ "updated": "2026-12-28T18:49:16.981Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -36890,6 +36890,16 @@
    "itemId": 498140005,
    "item": "MRID Clamshell Laptop",
    "q": "red"
+  },
+  {
+   "t": 1798344130262,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
   },
   {
    "t": 1798345744185,
