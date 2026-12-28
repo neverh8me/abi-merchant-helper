@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:16:33.026Z",
+ "updated": "2026-12-28T20:26:41.142Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38059,6 +38059,36 @@
    "price": 56000,
    "itemId": 498090001,
    "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1798463216889,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798463226090,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798463227502,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050026,
+   "item": "Hydraulic Wrench",
    "q": "gold"
   },
   {
