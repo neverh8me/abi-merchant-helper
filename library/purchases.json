@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:44:11.240Z",
+ "updated": "2026-12-28T11:39:13.957Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37610,6 +37610,16 @@
    "itemId": 408120017,
    "item": "Leveler",
    "q": "gold"
+  },
+  {
+   "t": 1798444775345,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
