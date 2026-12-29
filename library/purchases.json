@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:08:18.400Z",
+ "updated": "2026-12-29T20:47:07.704Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -39410,6 +39410,16 @@
    "itemId": 408140024,
    "item": "Laptop Computer",
    "q": "gold"
+  },
+  {
+   "t": 1798568685540,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1798569434835,
