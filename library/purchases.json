@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:00:00.473Z",
+ "updated": "2026-12-29T05:28:04.917Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38132,6 +38132,36 @@
    "q": "purple"
   },
   {
+   "t": 1798451149228,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050030,
+   "item": "Pipe Cleaning Kit",
+   "q": "purple"
+  },
+  {
+   "t": 1798451150771,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050006,
+   "item": "Toolkit",
+   "q": "purple"
+  },
+  {
+   "t": 1798451205723,
+   "soundId": "lib:med_metal_crisp",
+   "size": "2x3",
+   "label": "",
+   "price": 376000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
    "t": 1798451329974,
    "soundId": null,
    "size": "",
@@ -38189,6 +38219,16 @@
    "price": 56000,
    "itemId": 498090001,
    "item": "Voss' Journal",
+   "q": "gold"
+  },
+  {
+   "t": 1798459595424,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
    "q": "gold"
   },
   {
@@ -38382,6 +38422,26 @@
    "q": "gold"
   },
   {
+   "t": 1798484624729,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798484624733,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080001,
+   "item": "Gold Cheetah Statue",
+   "q": "gold"
+  },
+  {
    "t": 1798486736986,
    "soundId": null,
    "size": "",
@@ -38420,6 +38480,146 @@
    "itemId": 408120020,
    "item": "Laser Pointer Module",
    "q": "gold"
+  },
+  {
+   "t": 1798489516605,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798489516611,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120014,
+   "item": "Radio",
+   "q": "purple"
+  },
+  {
+   "t": 1798492968519,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798492976273,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408010005,
+   "item": "Oil",
+   "q": "purple"
+  },
+  {
+   "t": 1798497363964,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 200000,
+   "itemId": 408010005,
+   "item": "Oil",
+   "q": "purple"
+  },
+  {
+   "t": 1798497410906,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798503503334,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798513114840,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498080009,
+   "item": "Lyre",
+   "q": "red"
+  },
+  {
+   "t": 1798513114847,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1798513150374,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
+  },
+  {
+   "t": 1798513344547,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
+   "t": 1798513366369,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 168000,
+   "itemId": 408080026,
+   "item": "Brooch",
+   "q": "gold"
+  },
+  {
+   "t": 1798514816468,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080016,
+   "item": "Amber Heart of Heaven",
+   "q": "red"
+  },
+  {
+   "t": 1798514816475,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   }
  ]
 }
