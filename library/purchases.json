@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:52:58.444Z",
+ "updated": "2026-12-29T13:57:35.238Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38369,6 +38369,16 @@
    "price": 70000,
    "itemId": 408050026,
    "item": "Hydraulic Wrench",
+   "q": "gold"
+  },
+  {
+   "t": 1798463609815,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 75000,
+   "itemId": 408140001,
+   "item": "Game Console",
    "q": "gold"
   },
   {
