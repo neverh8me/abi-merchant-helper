@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:09:36.631Z",
+ "updated": "2026-12-29T18:50:03.334Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37512,6 +37512,26 @@
    "q": "blue"
   },
   {
+   "t": 1798383671420,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798383780412,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
    "t": 1798384329033,
    "soundId": null,
    "size": "",
@@ -37592,6 +37612,26 @@
    "q": "red"
   },
   {
+   "t": 1798386926392,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798386926393,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
    "t": 1798386954471,
    "soundId": null,
    "size": "",
@@ -37600,6 +37640,16 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1798387186184,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
   },
   {
    "t": 1798387481860,
