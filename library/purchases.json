@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:46:27.427Z",
+ "updated": "2026-12-29T11:08:20.913Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37682,6 +37682,16 @@
    "q": "gold"
   },
   {
+   "t": 1798392008258,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
    "t": 1798392116784,
    "soundId": null,
    "size": "",
@@ -37830,6 +37840,36 @@
    "itemId": 498060001,
    "item": "Space Lab Toybox",
    "q": "gold"
+  },
+  {
+   "t": 1798397846847,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70600,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798397864992,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080004,
+   "item": "Gold Watch",
+   "q": "gold"
+  },
+  {
+   "t": 1798397882866,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70080,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1798397987748,
