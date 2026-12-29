@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:29:01.967Z",
+ "updated": "2026-12-29T16:25:29.297Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38937,6 +38937,66 @@
    "size": "2x2",
    "label": "Uncommon Mystery Cargo",
    "price": 250000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
+  },
+  {
+   "t": 1798545999148,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798550024050,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798551968236,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798552006590,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408020019,
+   "item": "Titanium Alloy Plate",
+   "q": "gold"
+  },
+  {
+   "t": 1798552048657,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408080019,
+   "item": "Record Player",
+   "q": "gold"
+  },
+  {
+   "t": 1798552123215,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
    "itemId": 408140024,
    "item": "Laptop Computer",
    "q": "gold"
