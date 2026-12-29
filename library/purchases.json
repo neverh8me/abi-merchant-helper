@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:29:04.563Z",
+ "updated": "2026-12-29T19:39:33.384Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38989,6 +38989,26 @@
    "price": 32000,
    "itemId": 498070013,
    "item": "Mutated Tissue Mass",
+   "q": "gold"
+  },
+  {
+   "t": 1798495464403,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798495514315,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 350000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
