@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:57:22.802Z",
+ "updated": "2026-12-29T10:11:33.534Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38440,6 +38440,36 @@
    "itemId": 408100011,
    "item": "Antenna",
    "q": "gold"
+  },
+  {
+   "t": 1798478177120,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 225000,
+   "itemId": 408010008,
+   "item": "Propane Tank",
+   "q": "purple"
+  },
+  {
+   "t": 1798478186802,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 63000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1798478197867,
+   "soundId": null,
+   "size": "",
+   "label": "Paper",
+   "price": 13500,
+   "itemId": 498090002,
+   "item": "Space Boy Comic",
+   "q": "purple"
   },
   {
    "t": 1798479384233,
