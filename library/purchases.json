@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:46:04.822Z",
+ "updated": "2026-12-29T00:27:28.073Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38309,6 +38309,16 @@
    "price": 70000,
    "itemId": 408100011,
    "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1798479384233,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 40000,
+   "itemId": 498010003,
+   "item": "Magnesium Flint",
    "q": "gold"
   },
   {
