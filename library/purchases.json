@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:11:33.534Z",
+ "updated": "2026-12-29T10:24:21.387Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38622,6 +38622,16 @@
    "q": "purple"
   },
   {
+   "t": 1798491375812,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
+  },
+  {
    "t": 1798492968519,
    "soundId": null,
    "size": "",
@@ -38640,6 +38650,26 @@
    "itemId": 408010005,
    "item": "Oil",
    "q": "purple"
+  },
+  {
+   "t": 1798493921175,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
+  },
+  {
+   "t": 1798493953577,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 498080006,
+   "item": "Ancient Golden Mask Replica",
+   "q": "red"
   },
   {
    "t": 1798497363964,
