@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:10:42.721Z",
+ "updated": "2026-12-30T14:10:46.250Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40125,6 +40125,16 @@
    "t": 1798621675183,
    "soundId": "lib:med_statue",
    "size": "2x3",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1798621766602,
+   "soundId": null,
+   "size": "",
    "label": "Uncommon Mystery Cargo",
    "price": 270000,
    "itemId": 408080038,
