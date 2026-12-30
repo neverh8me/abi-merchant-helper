@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:10:46.250Z",
+ "updated": "2026-12-30T15:33:15.467Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40190,6 +40190,26 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1798637913251,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1798637913251,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408140024,
+   "item": "Laptop Computer",
+   "q": "gold"
   }
  ]
 }
