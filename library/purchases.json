@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:07:41.048Z",
+ "updated": "2026-12-30T17:13:18.990Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40010,6 +40010,26 @@
    "itemId": 408100007,
    "item": "Oscilloscope",
    "q": "purple"
+  },
+  {
+   "t": 1798576774401,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408080014,
+   "item": "Porcelain",
+   "q": "gold"
+  },
+  {
+   "t": 1798576786931,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x2",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
+   "q": "gold"
   },
   {
    "t": 1798576789898,
