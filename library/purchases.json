@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:30:31.892Z",
+ "updated": "2026-12-30T13:37:57.146Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -39900,6 +39900,16 @@
    "itemId": 498090001,
    "item": "Voss' Journal",
    "q": "gold"
+  },
+  {
+   "t": 1798635007425,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498080003,
+   "item": "\"Dawn\"",
+   "q": "red"
   }
  ]
 }
