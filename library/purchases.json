@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:40:45.652Z",
+ "updated": "2026-12-30T23:01:32.317Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37903,6 +37903,26 @@
   },
   {
    "t": 1798391362841,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 56000,
+   "itemId": 408050033,
+   "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798391386856,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
+  },
+  {
+   "t": 1798391396622,
    "soundId": null,
    "size": "",
    "label": "Mystery Cargo",
