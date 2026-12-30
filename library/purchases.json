@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:47:35.253Z",
+ "updated": "2026-12-30T06:15:59.661Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -1359,6 +1359,16 @@
    "price": 270000,
    "itemId": 498080016,
    "item": "Amber Heart of Heaven",
+   "q": "red"
+  },
+  {
+   "t": 1794588334133,
+   "soundId": "lib:med_statue",
+   "size": "2x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080041,
+   "item": "Gold Snake",
    "q": "red"
   },
   {
