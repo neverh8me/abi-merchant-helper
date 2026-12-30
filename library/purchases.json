@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:39:49.775Z",
+ "updated": "2026-12-30T19:27:23.813Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -39912,6 +39912,16 @@
    "q": "gold"
   },
   {
+   "t": 1798568206202,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
    "t": 1798568380621,
    "soundId": null,
    "size": "",
@@ -39980,6 +39990,46 @@
    "itemId": 408070016,
    "item": "Metal Heart",
    "q": "gold"
+  },
+  {
+   "t": 1798572034362,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "",
+   "price": 470000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798572161978,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798572271741,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798572325993,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
   },
   {
    "t": 1798572748769,
