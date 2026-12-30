@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:31:34.077Z",
+ "updated": "2026-12-30T16:32:27.504Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40240,6 +40240,36 @@
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
    "q": "red"
+  },
+  {
+   "t": 1798642281288,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1798642339739,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798642386402,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408100007,
+   "item": "Oscilloscope",
+   "q": "purple"
   },
   {
    "t": 1798644831700,
