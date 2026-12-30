@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:30:13.741Z",
+ "updated": "2026-12-30T11:13:02.252Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -38860,6 +38860,16 @@
    "itemId": 498060006,
    "item": "Toland Access Card",
    "q": "gold"
+  },
+  {
+   "t": 1798483577924,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1798484624729,
