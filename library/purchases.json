@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:23:53.118Z",
+ "updated": "2026-12-30T22:40:45.652Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -31979,6 +31979,16 @@
    "price": 216000,
    "itemId": 498100003,
    "item": "Three-Axis Gyro Controller Prototype",
+   "q": "red"
+  },
+  {
+   "t": 1797773619805,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 590600,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
    "q": "red"
   },
   {
