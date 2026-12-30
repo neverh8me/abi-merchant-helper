@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:07:13.993Z",
+ "updated": "2026-12-30T17:07:41.048Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -39979,6 +39979,16 @@
    "price": 250000,
    "itemId": 408050033,
    "item": "Hydraulic Expander",
+   "q": "gold"
+  },
+  {
+   "t": 1798574917138,
+   "soundId": "lib:electronicdevice",
+   "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
