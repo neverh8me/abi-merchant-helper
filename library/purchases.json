@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:22:37.536Z",
+ "updated": "2026-12-31T16:30:24.616Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40280,6 +40280,16 @@
    "itemId": 408100007,
    "item": "Oscilloscope",
    "q": "purple"
+  },
+  {
+   "t": 1798576569286,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408010009,
+   "item": "Fuel Tank",
+   "q": "gold"
   },
   {
    "t": 1798576774401,
