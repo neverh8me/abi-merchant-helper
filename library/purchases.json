@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:48:51.116Z",
+ "updated": "2026-12-31T14:00:46.464Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40780,6 +40780,16 @@
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
+  },
+  {
+   "t": 1798645192480,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 408080030,
+   "item": "Gold Cup",
+   "q": "gold"
   },
   {
    "t": 1798649316817,
