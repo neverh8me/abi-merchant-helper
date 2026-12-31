@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:32:53.364Z",
+ "updated": "2026-12-31T11:54:40.800Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40002,6 +40002,16 @@
    "q": "gold"
   },
   {
+   "t": 1798561272034,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 498020001,
+   "item": "Arched Corrugated Steel Plate",
+   "q": "gold"
+  },
+  {
    "t": 1798561563538,
    "soundId": null,
    "size": "",
@@ -40099,6 +40109,16 @@
    "price": 250000,
    "itemId": 498080018,
    "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798569360890,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408080029,
+   "item": "Gem Necklace",
    "q": "red"
   },
   {
