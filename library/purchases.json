@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:55:03.972Z",
+ "updated": "2026-12-31T03:08:54.844Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -37229,6 +37229,26 @@
    "price": 270000,
    "itemId": 498060001,
    "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798349798079,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498100001,
+   "item": "Aerospace Navigator",
+   "q": "red"
+  },
+  {
+   "t": 1798349860480,
+   "soundId": "lib:electronicdevice",
+   "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   },
   {
