@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:27:25.696Z",
+ "updated": "2026-12-31T17:27:51.290Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41159,6 +41159,16 @@
    "price": 250000,
    "itemId": 408080049,
    "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798734817796,
+   "soundId": "lib:electronicdevice",
+   "size": "1x2",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120017,
+   "item": "Leveler",
    "q": "gold"
   }
  ]
