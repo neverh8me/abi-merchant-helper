@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:26:04.936Z",
+ "updated": "2026-12-31T04:55:34.798Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40730,6 +40730,36 @@
    "itemId": 408080028,
    "item": "Gold Cube",
    "q": "gold"
+  },
+  {
+   "t": 1798661347899,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
+  },
+  {
+   "t": 1798661437881,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 470000,
+   "itemId": 498100001,
+   "item": "Aerospace Navigator",
+   "q": "red"
+  },
+  {
+   "t": 1798662618763,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 270000,
+   "itemId": 408080038,
+   "item": "Plaster Sculpture",
+   "q": "purple"
   }
  ]
 }
