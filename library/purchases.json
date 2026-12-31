@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:44:12.096Z",
+ "updated": "2026-12-31T08:08:50.964Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40402,6 +40402,16 @@
    "q": "gold"
   },
   {
+   "t": 1798596958088,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408120013,
+   "item": "TI Module",
+   "q": "red"
+  },
+  {
    "t": 1798606223238,
    "soundId": null,
    "size": "",
@@ -40440,6 +40450,36 @@
    "itemId": 408120013,
    "item": "TI Module",
    "q": "red"
+  },
+  {
+   "t": 1798616802599,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798616845010,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 280000,
+   "itemId": 408100011,
+   "item": "Antenna",
+   "q": "gold"
+  },
+  {
+   "t": 1798616853353,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 408040004,
+   "item": "Car Battery",
+   "q": "gold"
   },
   {
    "t": 1798618504525,
@@ -40770,6 +40810,16 @@
    "itemId": 408080038,
    "item": "Plaster Sculpture",
    "q": "purple"
+  },
+  {
+   "t": 1798675909950,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
   }
  ]
 }
