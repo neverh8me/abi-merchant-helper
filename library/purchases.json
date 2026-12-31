@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:14:37.382Z",
+ "updated": "2026-12-31T16:21:44.036Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41040,6 +41040,16 @@
    "itemId": 498080001,
    "item": "Gilded Cage Music Box",
    "q": "red"
+  },
+  {
+   "t": 1798718794449,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 210000,
+   "itemId": 408080028,
+   "item": "Gold Cube",
+   "q": "gold"
   },
   {
    "t": 1798722884949,
