@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:54:40.800Z",
+ "updated": "2026-12-31T11:57:50.799Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -40883,6 +40883,26 @@
   },
   {
    "t": 1798675909950,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498080001,
+   "item": "Gilded Cage Music Box",
+   "q": "red"
+  },
+  {
+   "t": 1798718215390,
+   "soundId": "lib:small_metal_crisp",
+   "size": "2x3",
+   "label": "Rare Mystery Cargo",
+   "price": 440000,
+   "itemId": 498060001,
+   "item": "Space Lab Toybox",
+   "q": "gold"
+  },
+  {
+   "t": 1798718223473,
    "soundId": null,
    "size": "",
    "label": "Uncommon Mystery Cargo",
