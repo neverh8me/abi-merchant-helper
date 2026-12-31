@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:31:27.329Z",
+ "updated": "2026-12-31T16:14:37.382Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41000,6 +41000,26 @@
    "itemId": 498080001,
    "item": "Gilded Cage Music Box",
    "q": "red"
+  },
+  {
+   "t": 1798705375733,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
+  },
+  {
+   "t": 1798705440451,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498070009,
+   "item": "Infrared Therapy Lamp",
+   "q": "gold"
   },
   {
    "t": 1798718215390,
