@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:49:08.533Z",
+ "updated": "2027-01-01T01:31:53.200Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41279,6 +41279,16 @@
    "price": 250000,
    "itemId": 408080049,
    "item": "Raw Diamond Ore",
+   "q": "gold"
+  },
+  {
+   "t": 1798734716613,
+   "soundId": null,
+   "size": "",
+   "label": "Mystery Cargo",
+   "price": 70000,
+   "itemId": 408140001,
+   "item": "Game Console",
    "q": "gold"
   },
   {
