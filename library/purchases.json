@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:05:12.576Z",
+ "updated": "2027-01-01T22:22:45.210Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41730,6 +41730,36 @@
    "itemId": 498140003,
    "item": "Capsule TV",
    "q": "red"
+  },
+  {
+   "t": 1798821887974,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 216000,
+   "itemId": 498070011,
+   "item": "Pheromone Test Kit",
+   "q": "gold"
+  },
+  {
+   "t": 1798821933278,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
+  },
+  {
+   "t": 1798821936550,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 200000,
+   "itemId": 408090019,
+   "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
   }
  ]
 }
