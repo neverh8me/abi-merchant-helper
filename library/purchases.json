@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:53:11.999Z",
+ "updated": "2027-01-01T14:58:49.517Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41470,6 +41470,26 @@
    "itemId": 408040006,
    "item": "Solar Panel",
    "q": "purple"
+  },
+  {
+   "t": 1798815195496,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 550000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
+  },
+  {
+   "t": 1798815202882,
+   "soundId": null,
+   "size": "",
+   "label": "Rare Mystery Cargo",
+   "price": 650000,
+   "itemId": 498140003,
+   "item": "Capsule TV",
+   "q": "red"
   }
  ]
 }
