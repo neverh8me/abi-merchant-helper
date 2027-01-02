@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:21:45.738Z",
+ "updated": "2027-01-02T09:25:47.558Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41840,6 +41840,26 @@
    "itemId": 408090019,
    "item": "Gungnir Blueprint Fragments",
    "q": "gold"
+  },
+  {
+   "t": 1798825155835,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
+  },
+  {
+   "t": 1798826907278,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 498080018,
+   "item": "\"Destiny\" Gold Clay Tablet",
+   "q": "red"
   },
   {
    "t": 1798843684452,
