@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:38:22.271Z",
+ "updated": "2027-01-02T09:21:45.738Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41890,6 +41890,16 @@
    "itemId": 498080003,
    "item": "\"Dawn\"",
    "q": "red"
+  },
+  {
+   "t": 1798879766995,
+   "soundId": null,
+   "size": "",
+   "label": "Military Items",
+   "price": 50000,
+   "itemId": 408120017,
+   "item": "Leveler",
+   "q": "gold"
   }
  ]
 }
