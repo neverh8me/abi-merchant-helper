@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:24:11.687Z",
+ "updated": "2027-01-02T07:53:12.369Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -34399,6 +34399,16 @@
    "price": 216000,
    "itemId": 498070010,
    "item": "Mutant Heart Sample",
+   "q": "gold"
+  },
+  {
+   "t": 1798051584731,
+   "soundId": null,
+   "size": "",
+   "label": "Uncommon Mystery Cargo",
+   "price": 250000,
+   "itemId": 408070016,
+   "item": "Metal Heart",
    "q": "gold"
   },
   {
