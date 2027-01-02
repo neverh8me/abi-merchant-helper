@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:06:30.190Z",
+ "updated": "2027-01-02T00:20:24.880Z",
  "purchases": [
   {
    "t": 1793053488470,
@@ -41809,6 +41809,16 @@
    "price": 200000,
    "itemId": 408090019,
    "item": "Gungnir Blueprint Fragments",
+   "q": "gold"
+  },
+  {
+   "t": 1798848636939,
+   "soundId": "lib:med_comp",
+   "size": "2x2",
+   "label": "Household Items",
+   "price": 100000,
+   "itemId": 408060043,
+   "item": "Film Stock",
    "q": "gold"
   }
  ]
